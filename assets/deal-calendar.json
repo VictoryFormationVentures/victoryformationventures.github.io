@@ -1,962 +1,7 @@
 {
-  "updatedAt": "2026-12-07T07:03:35-06:00",
+  "updatedAt": "2026-12-14T07:00:15-06:00",
   "_note": "Austin-area real estate events (Travis, Williamson, Hays). Refreshed weekly by the 'refresh-austin-deal-events' scheduled task; verified:false entries are recurring public meetings inferred from posted schedules, confirm before attending.",
   "events": [
-    {
-      "title": "Amplify Referral Network Community: Monday Morning Online Networking",
-      "start": "2026-12-07T08:00:00-06:00",
-      "end": "2026-12-07T09:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS",
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Amplify REI",
-      "location": "Online",
-      "description": "Weekly Monday 8 AM online referral networking hosted by Amplify REI. Verified on Meetup; the same slot is listed every Monday through February 22, 2027 (Dec 14, 21, 28; Jan 4, 11, 18, 25; Feb 1, 8, 15, 22).",
-      "whosThere": "Amplify REI members, investors, agents, lenders and vendors",
-      "cost": "Free",
-      "link": "https://www.meetup.com/amplify-rei/events/tgbfcvyjcqbkb/",
-      "linkLabel": "Meetup event"
-    },
-    {
-      "title": "TREPAC Headshot Session",
-      "start": "2026-12-07T11:00:00-06:00",
-      "end": "2026-12-07T14:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Austin Board of REALTORS / Unlock MLS",
-      "location": "ABoR, 4800 Spicewood Springs Rd, Austin, TX 78759",
-      "description": "Professional headshot session at the ABoR office as a TREPAC fundraiser. Verified on the Unlock MLS events listing.",
-      "whosThere": "REALTORS and affiliates updating marketing photos",
-      "cost": "$45",
-      "link": "https://www.unlockmls.com/event/trepac-headshot-session",
-      "linkLabel": "Unlock MLS event page"
-    },
-    {
-      "title": "Elite REI Mastermind Preview: First 3 Deals (online)",
-      "start": "2026-12-07T19:00:00-06:00",
-      "end": "2026-12-07T20:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Smart Money Austin (Debbie M.)",
-      "location": "Online (link visible to attendees)",
-      "description": "90-minute online preview of a mastermind that helps newer investors get their first three deals done. Confirmed on the meetup event page.",
-      "whosThere": "New investors",
-      "cost": "See link",
-      "link": "https://www.meetup.com/austin-real-estate-investor-community/events/317510345/",
-      "linkLabel": "RSVP"
-    },
-    {
-      "title": "Pflugerville Planning & Zoning Commission Meeting",
-      "start": "2026-12-07T19:00:00-06:00",
-      "end": "2026-12-07T21:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "BUILDERS",
-        "DEVELOPERS",
-        "PLANNING"
-      ],
-      "verified": false,
-      "priority": false,
-      "host": "City of Pflugerville",
-      "location": "1611 Pfennig Ln, Pflugerville, TX 78660",
-      "description": "Regular Planning and Zoning Commission meeting. Pattern inferred from the Oct 5, 2026 regular meeting (Monday, 7 p.m.) on the City's Legistar calendar; the commission may also hold additional Monday meetings. Inferred from regular schedule; confirm agenda before attending.",
-      "whosThere": "P&Z commissioners, Pflugerville planning staff, developers",
-      "cost": "free",
-      "link": "https://pflugerville.legistar.com/Calendar.aspx",
-      "linkLabel": "Pflugerville Legistar calendar"
-    },
-    {
-      "title": "What the Broker, the Developer and the Banker See Coming in 2027",
-      "start": "2026-12-08T08:30:00-06:00",
-      "end": "2026-12-08T09:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "DEVELOPERS",
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": true,
-      "host": "Hays County Commercial Real Estate Opportunities Group (Tim D.)",
-      "location": "Buda Fire Station #1, 209 FM 2770, Buda, TX",
-      "description": "Three speakers, a land and industrial broker, a retail and multifamily developer, and a commercial banking VP, give their 2027 outlook for Hays County commercial real estate and explain how lenders evaluate asset classes. The group meets the second Tuesday of every month with networking before and after.",
-      "whosThere": "Hays County commercial brokers, developers, investors, lenders and local officials",
-      "cost": "See link",
-      "link": "https://www.meetup.com/hays-county-commercial-real-estate-meetup-group/events/317653183/",
-      "linkLabel": "Meetup event"
-    },
-    {
-      "title": "Five Points: TREC Legal Update I (CE)",
-      "start": "2026-12-08T09:00:00-06:00",
-      "end": "2026-12-08T13:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Five Points Board of REALTORS (Williamson and Bastrop counties)",
-      "location": "Venue not listed; likely Five Points office, 123 E Old Settlers Blvd, Round Rock, TX 78664",
-      "description": "Required TREC Legal Update I continuing education class listed on the Five Points Eventbrite page for Tue Dec 8 at 9:00 AM CST. End time not listed; 4 hours assumed for a standard Legal Update course.",
-      "whosThere": "Williamson and Bastrop county REALTORS renewing licenses",
-      "cost": "Free",
-      "link": "https://www.eventbrite.com/o/104758112321",
-      "linkLabel": "Five Points on Eventbrite"
-    },
-    {
-      "title": "Hays County Commissioners Court - Regular Meeting",
-      "start": "2026-12-08T09:00:00-06:00",
-      "end": "2026-12-08T12:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "DEVELOPERS",
-        "PLANNING"
-      ],
-      "verified": false,
-      "priority": false,
-      "host": "Hays County",
-      "location": "Hays County Historic Courthouse, 111 E San Antonio St, Room 301, San Marcos, TX 78666",
-      "description": "County states the court meets Tuesdays at 9 a.m. unless otherwise posted. Date inferred from a posted recurring schedule or past meeting pattern, not confirmed for this exact date. Check the posted agenda.",
-      "whosThere": "Commissioners, city staff, applicants, public",
-      "cost": "Free, open to the public",
-      "link": "https://www.hayscountytx.gov/commissioners-court-meeting-dates",
-      "linkLabel": "Meeting dates"
-    },
-    {
-      "title": "TRPM: The Business and Its Assets",
-      "start": "2026-12-08T09:00:00-06:00",
-      "end": "2026-12-08T16:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Austin Board of REALTORS / Unlock MLS",
-      "location": "Not listed",
-      "description": "Texas Residential Property Manager certification course on running a property management business.",
-      "whosThere": "Property managers and leasing agents",
-      "cost": "",
-      "link": "https://www.unlockmls.com/class/trpm-the-business-and-its-assets",
-      "linkLabel": "ABoR / Unlock MLS"
-    },
-    {
-      "title": "Travis County Commissioners Court - Regular Meeting",
-      "start": "2026-12-08T09:00:00-06:00",
-      "end": "2026-12-08T12:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "DEVELOPERS",
-        "PLANNING"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Travis County Commissioners Court",
-      "location": "Travis County Administration Building, Commissioners Courtroom, 1st Floor, 700 Lavaca St, Austin, TX 78701",
-      "description": "Voting session listed on the approved 2026 Travis County Commissioners Court calendar. The agenda posts on the county's interactive agenda portal the week before and typically includes subdivision plats, road and drainage items, and county contracts.",
-      "whosThere": "County Judge and four county commissioners, county department heads, Transportation and Natural Resources staff, developers with subdivision and platting items, and residents",
-      "cost": "Free",
-      "link": "https://www.traviscountytx.gov/commissioners-court",
-      "linkLabel": "Travis County Commissioners Court"
-    },
-    {
-      "title": "Williamson County Commissioners Court - Regular Meeting",
-      "start": "2026-12-08T09:30:00-06:00",
-      "end": "2026-12-08T11:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "DEVELOPERS",
-        "PLANNING"
-      ],
-      "verified": false,
-      "priority": false,
-      "host": "Williamson County",
-      "location": "Williamson County Commissioners Courtroom, 1848 Texas Trail, Georgetown, TX 78626",
-      "description": "Court met Tuesdays at 9:30 a.m. in April 2026 agendas (Apr 14, Apr 21); weekly pattern assumed. Date inferred from a posted recurring schedule or past meeting pattern, not confirmed for this exact date. Check the posted agenda.",
-      "whosThere": "Commissioners, city staff, applicants, public",
-      "cost": "Free, open to the public",
-      "link": "https://public.destinyhosted.com/94526/agenda/agenda.cfm",
-      "linkLabel": "Agenda portal"
-    },
-    {
-      "title": "Unlock MLS Workshop: Using Data to Predict Trends",
-      "start": "2026-12-08T10:00:00-06:00",
-      "end": "2026-12-08T11:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS",
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Austin Board of REALTORS / Unlock MLS",
-      "location": "ABoR HQ, 4800 Spicewood Springs Rd, Austin, TX 78759",
-      "description": "Hands-on MLS workshop on reading market data to anticipate local trends. Confirmed on unlockmls.com events list.",
-      "whosThere": "agents, brokers, investor-agents",
-      "cost": "$15 subscribers / $19 non-subscribers",
-      "link": "https://www.unlockmls.com/class/mls-workshop-using-data-to-predict-trends",
-      "linkLabel": "Register"
-    },
-    {
-      "title": "Behind the Deal: LIVE Commercial Real Estate Development Case Studies",
-      "start": "2026-12-08T11:30:00-06:00",
-      "end": "2026-12-08T13:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "DEVELOPERS",
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": true,
-      "host": "Real Estate Investing For The Win (Linda Pedersen) with Austin Commercial Real Estate Investing Discussion",
-      "location": "Casa Chapala, 9041 Research Blvd #100, Austin, TX 78759",
-      "description": "Monthly second-Tuesday lunch series following two active Central Texas developments, an RV resort at McKinney Roughs and a retail project in Buda, through real numbers and decisions. No paid program; buy lunch to support the venue.",
-      "whosThere": "Commercial investors, developers, residential investors moving into larger deals",
-      "cost": "Free; purchase lunch",
-      "link": "https://www.meetup.com/reiftw/events/fzdqbvyjcqblb/",
-      "linkLabel": "REIFTW"
-    },
-    {
-      "title": "Amplify Referral Network Community: Tuesday Midday Online Networking",
-      "start": "2026-12-08T12:00:00-06:00",
-      "end": "2026-12-08T13:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Amplify REI",
-      "location": "Online (Zoom)",
-      "description": "Weekly 60 minute online referral and networking session run by the Amplify REI real estate investor community.",
-      "whosThere": "Austin area real estate investors, agents and service providers in the Amplify REI network",
-      "cost": "Free",
-      "link": "https://www.meetup.com/amplify-rei/events/317589978/",
-      "linkLabel": "Meetup event"
-    },
-    {
-      "title": "Austin Planning Commission - Regular Meeting",
-      "start": "2026-12-08T18:00:00-06:00",
-      "end": "2026-12-08T21:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "DEVELOPERS",
-        "PLANNING"
-      ],
-      "verified": true,
-      "priority": true,
-      "host": "City of Austin Planning Commission",
-      "location": "Austin City Hall, Council Chambers Room 1001, 301 W 2nd St, Austin, TX 78701",
-      "description": "Regular Planning Commission hearing on zoning cases, site plans and subdivisions. Date listed on the city's 2026 schedule; confirm posted agenda.",
-      "whosThere": "Commissioners, city planning staff, zoning attorneys, developers",
-      "cost": "Free",
-      "link": "https://www.austintexas.gov/boards-commissions/board/planning-commission",
-      "linkLabel": "Austin Planning Commission"
-    },
-    {
-      "title": "Buda Planning & Zoning Commission Meeting",
-      "start": "2026-12-08T18:00:00-06:00",
-      "end": "2026-12-08T20:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "DEVELOPERS",
-        "PLANNING"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "City of Buda",
-      "location": "Buda City Hall, 405 E. Loop Street, Building 100, Buda, TX 78610 (location not shown on the fetched page)",
-      "description": "Regular Planning and Zoning Commission meeting (second and fourth Tuesdays). Date and 6 p.m. start confirmed on the city Granicus agenda listing; the December 22 meeting is cancelled.",
-      "whosThere": "Commissioners, planning staff, developers",
-      "cost": "free",
-      "link": "https://buda-tx.granicus.com/ViewPublisher.php?view_id=1",
-      "linkLabel": "Agendas"
-    },
-    {
-      "title": "Georgetown City Council - Regular Meeting",
-      "start": "2026-12-08T18:00:00-06:00",
-      "end": "2026-12-08T21:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "DEVELOPERS",
-        "PLANNING"
-      ],
-      "verified": false,
-      "priority": false,
-      "host": "City of Georgetown",
-      "location": "Georgetown Council and Courts Building, 510 W. 9th St, Georgetown, TX 78626",
-      "description": "Council takes final action on rezonings, annexations, development agreements and MUD consents recommended by the Planning and Zoning Commission. Regular meetings are 2nd and 4th Tuesdays at 6 p.m. Date inferred from the posted recurring schedule; confirm the agenda before attending.",
-      "whosThere": "Mayor and Council, City Manager, Planning Director, developers and their counsel, residents",
-      "cost": "Free",
-      "link": "https://georgetown.org/agendas",
-      "linkLabel": "Georgetown agendas"
-    },
-    {
-      "title": "San Marcos Planning & Zoning Commission Meeting",
-      "start": "2026-12-08T18:00:00-06:00",
-      "end": "2026-12-08T21:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "BUILDERS",
-        "DEVELOPERS",
-        "PLANNING"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "City of San Marcos",
-      "location": "San Marcos City Council Chambers, 630 E. Hopkins Street, San Marcos, TX 78666",
-      "description": "Regular Planning and Zoning Commission meeting (2nd and 4th Tuesdays). 4th-Tuesday meetings in late Nov/Dec often shift for holidays. Date confirmed on the posted meeting calendar (https://www.sanmarcostx.gov/585/Planning-Zoning-Commission).",
-      "whosThere": "P&Z commissioners, San Marcos planning staff, developers, residents",
-      "cost": "free",
-      "link": "https://www.sanmarcostx.gov/585/Planning-Zoning-Commission",
-      "linkLabel": "San Marcos P&Z on Legistar"
-    },
-    {
-      "title": "Kyle Planning & Zoning Commission Meeting",
-      "start": "2026-12-08T18:30:00-06:00",
-      "end": "2026-12-08T20:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "BUILDERS",
-        "DEVELOPERS",
-        "PLANNING"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "City of Kyle",
-      "location": "Kyle City Hall Council Chambers, 100 W. Center Street, Kyle, TX 78640",
-      "description": "Regular Planning and Zoning Commission meeting (second and fourth Tuesdays, 6:30 pm). Date confirmed on the city Granicus agenda listing. No meeting is listed for December 22, 2026.",
-      "whosThere": "Planning staff, developers, land use attorneys, engineers, neighborhood groups",
-      "cost": "Free",
-      "link": "https://cityofkyletx.granicus.com/ViewPublisher.php?view_id=3",
-      "linkLabel": "Agendas"
-    },
-    {
-      "title": "Turn Your Property Into a Cash-Flow Business with Sober Living (online)",
-      "start": "2026-12-08T19:00:00-06:00",
-      "end": "2026-12-08T20:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Smart Money Austin / Agent Impact Network",
-      "location": "Online via Zoom",
-      "description": "Free webinar with an operator of four sober living homes on how the model works for landlords, with live Q&A. Confirmed on the meetup event page; end time estimated.",
-      "whosThere": "Landlords, buy-and-hold investors",
-      "cost": "Free",
-      "link": "https://www.meetup.com/austin-real-estate-investor-community/events/317362209/",
-      "linkLabel": "RSVP"
-    },
-    {
-      "title": "ULI Austin December Breakfast: Emerging Trends",
-      "start": "2026-12-09T08:00:00-06:00",
-      "end": "2026-12-09T10:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "DEVELOPERS",
-        "INVESTORS",
-        "PLANNING",
-        "BUILDERS"
-      ],
-      "verified": true,
-      "priority": true,
-      "host": "ULI Austin",
-      "location": "Austin Central Library, 710 W Cesar Chavez St, Austin, TX 78701 (livestream also offered)",
-      "description": "Local take on ULI/PwC Emerging Trends in Real Estate, the annual outlook capital and developers use to set next-year strategy. One of the best-attended ULI breakfasts for meeting developers and investors.",
-      "whosThere": "Developers, institutional and private investors, lenders, brokers, planners, public officials",
-      "cost": "Members $55 to $70; non-members $95; students $25",
-      "link": "https://austin.uli.org/events/detail/F2ACEDE4-E75A-4297-9689-B6286CB3A825",
-      "linkLabel": "ULI Austin"
-    },
-    {
-      "title": "Kyle Chamber Business Over Breakfast",
-      "start": "2026-12-09T08:15:00-06:00",
-      "end": "2026-12-09T09:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "DEVELOPERS",
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Kyle Area Chamber of Commerce",
-      "location": "Hampton Inn Kyle, 151 Bunton Creek Rd, Kyle, TX 78640",
-      "description": "Fast-paced monthly breakfast networking in Kyle with light breakfast and coffee.",
-      "whosThere": "Kyle/Buda business owners, agents, lenders, contractors",
-      "cost": "$15 members / $25 guests (early $10/$20)",
-      "link": "https://www.kylechamber.org/events/details/business-over-breakfast-12-09-2026-25559",
-      "linkLabel": "Kyle Chamber"
-    },
-    {
-      "title": "Five Points: Have Reservations? Oil, Gas and Other Minerals in the TX Contract (CE)",
-      "start": "2026-12-09T09:00:00-06:00",
-      "end": "2026-12-09T12:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS",
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Five Points Board of REALTORS (Williamson and Bastrop counties)",
-      "location": "Venue not listed; likely Five Points office, 123 E Old Settlers Blvd, Round Rock, TX 78664",
-      "description": "CE class on mineral reservations and the oil, gas and minerals addendum in Texas contracts, relevant for land and acreage deals in Williamson and Bastrop counties. Listed for Wed Dec 9 at 9:00 AM CST; end time not listed.",
-      "whosThere": "REALTORS working land, ranch and rural lots",
-      "cost": "Free",
-      "link": "https://www.eventbrite.com/o/104758112321",
-      "linkLabel": "Five Points on Eventbrite"
-    },
-    {
-      "title": "Simple Real Estate Strategies That Work (virtual)",
-      "start": "2026-12-09T09:00:00-06:00",
-      "end": "2026-12-09T10:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS",
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Smart Money Austin / Agent Impact Network",
-      "location": "Online",
-      "description": "Weekly live virtual session on practical real estate investing and agent strategies, new occurrence of a recurring Wednesday morning event.",
-      "whosThere": "New and intermediate investors and investor-friendly agents",
-      "cost": "Free",
-      "link": "https://www.meetup.com/austin-real-estate-investor-community/events/317499206/",
-      "linkLabel": "Meetup event"
-    },
-    {
-      "title": "TRPM: Residential Property Management Agreement",
-      "start": "2026-12-09T09:00:00-06:00",
-      "end": "2026-12-09T13:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS",
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Austin Board of REALTORS / Unlock MLS",
-      "location": "Not listed",
-      "description": "TRPM certification course on the residential property management agreement.",
-      "whosThere": "Property managers and leasing agents",
-      "cost": "$60 members / $75 non-members",
-      "link": "https://www.unlockmls.com/class/trpm-residential-property-management-agreement",
-      "linkLabel": "ABoR / Unlock MLS"
-    },
-    {
-      "title": "TAA Webinar: HUD Subsidized Housing Compliance Update, New Immigration Verification Requirements",
-      "start": "2026-12-09T09:30:00-06:00",
-      "end": "2026-12-09T10:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Texas Apartment Association (organized by AAGD)",
-      "location": "Live webinar",
-      "description": "Covers HUD changes to citizenship and immigration status verification effective December 14, 2026: affected programs and residents, new documentation and SAVE verification steps, owner and management agent responsibilities, deadlines for existing households and new applicants, and operational impacts on leasing, recertifications and staff training. Date and time verified on the TAA events calendar.",
-      "whosThere": "Owners and managers of affordable or HUD subsidized multifamily, compliance staff",
-      "cost": "Not listed",
-      "link": "https://www.taa.org/event/hud-subsidized-housing-compliance-update-what-you-need-to-know-about-the-new-immigration-verification-requirements-live-webinar/",
-      "linkLabel": "TAA event page"
-    },
-    {
-      "title": "RE-AI Advantage Lab: Turn AI Into Your Real Estate Advantage (online)",
-      "start": "2026-12-09T10:00:00-06:00",
-      "end": "2026-12-09T11:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS",
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Smart Money Austin / Agent Impact Network",
-      "location": "Online",
-      "description": "Weekly online lab on using AI tools in a real estate investing or brokerage business, new occurrence of a recurring Wednesday event.",
-      "whosThere": "Agents and investors looking to apply AI to lead generation and operations",
-      "cost": "Free",
-      "link": "https://www.meetup.com/austin-real-estate-investor-community/events/317500216/",
-      "linkLabel": "Meetup event"
-    },
-    {
-      "title": "Trades Together: Construction Business Networking",
-      "start": "2026-12-09T11:30:00-06:00",
-      "end": "2026-12-09T13:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "BUILDERS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "NetworkingATX (Justin Kessel)",
-      "location": "Anchor Bar, 2702 Parker Dr Ste B, Round Rock, TX 78681",
-      "description": "Structured construction-focused mastermind for owners and decision makers in the trades; guests welcome. Date confirmed on the NetworkingATX Eventbrite organizer page (Wed Dec 9, 11:30 AM); end time estimated.",
-      "whosThere": "Contractors, trades business owners, suppliers",
-      "cost": "See link (tickets from about $7.77 in past listings)",
-      "link": "https://www.eventbrite.com/e/trades-together-a-mastermind-for-construction-business-owners-tickets-1979900953048",
-      "linkLabel": "RSVP"
-    },
-    {
-      "title": "TRPM: Residential Evictions",
-      "start": "2026-12-09T14:00:00-06:00",
-      "end": "2026-12-09T16:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Austin Board of REALTORS / Unlock MLS",
-      "location": "Not listed",
-      "description": "TRPM certification course on the Texas residential eviction process.",
-      "whosThere": "Property managers and leasing agents",
-      "cost": "",
-      "link": "https://www.unlockmls.com/class/trpm-residential-evictions",
-      "linkLabel": "ABoR / Unlock MLS"
-    },
-    {
-      "title": "REI Business Setup: LLC, Taxes and Bookkeeping Done Right (online)",
-      "start": "2026-12-09T19:00:00-06:00",
-      "end": "2026-12-09T20:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Austin TX Real Estate Investor Group (cross posted by Smart Money Austin)",
-      "location": "Online",
-      "description": "Evening webinar on entity structure, tax treatment and bookkeeping for a real estate investing business.",
-      "whosThere": "New and growing Austin investors setting up or cleaning up their business structure",
-      "cost": "Free",
-      "link": "https://www.meetup.com/reiaustin/events/317645998/",
-      "linkLabel": "Meetup event"
-    },
-    {
-      "title": "Bisnow: Downtown Austin's Next Chapter",
-      "start": "2026-12-10T08:00:00-06:00",
-      "end": "2026-12-10T11:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "DEVELOPERS",
-        "INVESTORS",
-        "PLANNING"
-      ],
-      "verified": true,
-      "priority": true,
-      "host": "Bisnow",
-      "location": "The Royal Sonesta Austin (Stephen F. Austin), Capital Ballroom, 701 Congress Ave, Austin, TX 78701",
-      "description": "Panels on how developers are reshaping Austin's urban core through site acquisitions, deal structuring and major projects, with 3.19M SF under construction downtown. Direct access to active site buyers and their capital.",
-      "whosThere": "Developers, owners, investors, brokers, lenders, architects, government officials",
-      "cost": "$135 general / $120 groups of 4+",
-      "link": "https://www.bisnow.com/events/austin/commercial-real-estate/downtown-austin-10095",
-      "linkLabel": "Bisnow"
-    },
-    {
-      "title": "ULI Austin Why ULI? Info Session (December)",
-      "start": "2026-12-10T08:30:00-06:00",
-      "end": "2026-12-10T09:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "DEVELOPERS",
-        "PLANNING"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "ULI Austin",
-      "location": "Not listed (likely virtual)",
-      "description": "Short orientation on ULI Austin councils and committees. Helpful for deciding which ULI groups put you in regular contact with developers and capital.",
-      "whosThere": "Prospective and new ULI members, ULI staff and leaders",
-      "cost": "Not listed",
-      "link": "https://austin.uli.org/events/detail/109A8329-EA10-4E17-8682-35D117034752",
-      "linkLabel": "ULI Austin"
-    },
-    {
-      "title": "Five Points: TREC Legal Update II (CE)",
-      "start": "2026-12-10T09:00:00-06:00",
-      "end": "2026-12-10T13:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Five Points Board of REALTORS (Williamson and Bastrop counties)",
-      "location": "Venue not listed; likely Five Points office, 123 E Old Settlers Blvd, Round Rock, TX 78664",
-      "description": "Required TREC Legal Update II continuing education class listed for Thu Dec 10 at 9:00 AM CST. End time not listed; 4 hours assumed.",
-      "whosThere": "Williamson and Bastrop county REALTORS renewing licenses",
-      "cost": "Free",
-      "link": "https://www.eventbrite.com/o/104758112321",
-      "linkLabel": "Five Points on Eventbrite"
-    },
-    {
-      "title": "Real Estate Virtual Coffee Mastermind (online)",
-      "start": "2026-12-10T09:00:00-06:00",
-      "end": "2026-12-10T10:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS",
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Smart Money Austin / Austin TX Real Estate Investor Group",
-      "location": "Online",
-      "description": "Weekly Thursday morning live virtual networking and mastermind for real estate agents and investors, new occurrence of a recurring event.",
-      "whosThere": "Agents, investor-agents and investors trading referrals and market talk",
-      "cost": "Free",
-      "link": "https://www.meetup.com/austin-real-estate-investor-community/events/317514035/",
-      "linkLabel": "Meetup event"
-    },
-    {
-      "title": "TRPM: Maintenance and Relationships",
-      "start": "2026-12-10T09:00:00-06:00",
-      "end": "2026-12-10T16:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Austin Board of REALTORS / Unlock MLS",
-      "location": "Not listed",
-      "description": "TRPM certification course on maintenance and owner and tenant relationships.",
-      "whosThere": "Property managers and leasing agents",
-      "cost": "",
-      "link": "https://www.unlockmls.com/class/trpm-maintenance-and-relationships",
-      "linkLabel": "ABoR / Unlock MLS"
-    },
-    {
-      "title": "Travis County Commissioners Court - Work Session (Thursday)",
-      "start": "2026-12-10T09:00:00-06:00",
-      "end": "2026-12-10T12:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "DEVELOPERS",
-        "PLANNING"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Travis County",
-      "location": "Travis County Administration Building, Commissioners Courtroom, 700 Lavaca St, Austin, TX 78701",
-      "description": "Thursday session shown as a Court/Work Session on the county's approved 2026 Commissioners Court calendar. Work sessions are briefing-style with no votes; confirm the posted agenda.",
-      "whosThere": "County Judge and Commissioners, TNR and planning staff, county budget staff",
-      "cost": "Free",
-      "link": "https://countyclerk.traviscountytx.gov/departments/commissioners-court",
-      "linkLabel": "Court agendas"
-    },
-    {
-      "title": "Unlock MLS Contract to Close (3 CE)",
-      "start": "2026-12-10T09:00:00-06:00",
-      "end": "2026-12-10T12:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Austin Board of REALTORS / Unlock MLS",
-      "location": "Austin (location not listed)",
-      "description": "CE class walking through the transaction from executed contract to closing. Confirmed on unlockmls.com classes list.",
-      "whosThere": "agents, brokers, transaction coordinators",
-      "cost": "$39 subscribers / $51 non-subscribers",
-      "link": "https://www.unlockmls.com/class/unlock-mls-contract-to-close-2",
-      "linkLabel": "Register"
-    },
-    {
-      "title": "TAA Webinar: From Work Order to Lawsuit, Managing Mold Claims in Multifamily",
-      "start": "2026-12-10T09:30:00-06:00",
-      "end": "2026-12-10T11:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Texas Apartment Association (organized by AAGD)",
-      "location": "Live webinar",
-      "description": "Two-hour webinar on documenting, remediating and limiting legal exposure on resident mold complaints under Texas law. Listed on taa.org events calendar; year inferred from the calendar placement (Dec 10, 2026).",
-      "whosThere": "apartment owners, property managers, maintenance directors, risk managers",
-      "cost": "See link",
-      "link": "https://www.taa.org/event/from-work-order-to-lawsuit-managing-mold-claims-in-multifamily-live-webinar/",
-      "linkLabel": "Register"
-    },
-    {
-      "title": "Five Points Bastrop County Holiday Party and Ornament Exchange",
-      "start": "2026-12-10T10:00:00-06:00",
-      "end": "2026-12-10T12:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Five Points Board of REALTORS (Williamson and Bastrop counties)",
-      "location": "Community Gardens, Bastrop, TX",
-      "description": "Bastrop County member holiday party and ornament exchange. Date, 10 AM start and venue confirmed on the Five Points Eventbrite organizer page; end time estimated.",
-      "whosThere": "Bastrop and Williamson County agents, brokers, affiliates",
-      "cost": "See link",
-      "link": "https://fivepointsrealtors.com/wp-content/uploads/2026/09/2026-Events-Schedule-9.17.26.pdf",
-      "linkLabel": "Schedule PDF"
-    },
-    {
-      "title": "Real Estate Networking | REAL Cafe Austin",
-      "start": "2026-12-10T10:00:00-06:00",
-      "end": "2026-12-10T11:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS",
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "@ianofAustin | Community Real Estate Events",
-      "location": "Hank's Austin, 5811 Berkman Drive, Austin, TX 78723",
-      "description": "Informal monthly coffee meetup for Greater Austin real estate professionals with no agenda, typically 10 to 70 attendees. Mostly agents and real estate-adjacent professionals.",
-      "whosThere": "Real estate agents, lenders, title and other real estate-adjacent professionals",
-      "cost": "Free",
-      "link": "https://www.eventbrite.com/e/real-estate-networking-real-cafe-tickets-1998118453081",
-      "linkLabel": "REAL Cafe"
-    },
-    {
-      "title": "The Real Estate Money Machine: Put It All Together (online)",
-      "start": "2026-12-10T11:00:00-06:00",
-      "end": "2026-12-10T12:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Real Estate: Investment-Education-Training-and-Networking / Agent Impact Network",
-      "location": "Online via Zoom",
-      "description": "Final session of an eight-week coaching series with John Renken on the sales cycle and a 90-day business plan. Confirmed on the meetup event page; end time estimated.",
-      "whosThere": "Agents and investor-agents",
-      "cost": "Free",
-      "link": "https://www.meetup.com/texas-real-estate-investment-education-training-networking/events/316965734/",
-      "linkLabel": "RSVP"
-    },
-    {
-      "title": "Four Rivers: Go Beyond the Cartoon Selfie, Live Agent Workshop",
-      "start": "2026-12-10T11:30:00-06:00",
-      "end": "2026-12-10T13:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Four Rivers Association of REALTORS (facility event)",
-      "location": "Four Rivers office, San Marcos (venue not listed on calendar)",
-      "description": "Lunchtime marketing and personal branding workshop for agents. Confirmed on fourriversrealtors.com December calendar; cost not listed. The Four Rivers January and February 2027 calendars show no classes yet.",
-      "whosThere": "agents, brokers",
-      "cost": "See link",
-      "link": "https://www.fourriversrealtors.com/calendar/events-calendar/35-facility-rental/12003-go-beyond-the-cartoon-selfie-live-agent-workshop",
-      "linkLabel": "Details"
-    },
-    {
-      "title": "Real Estate Investor Masterminds - Thursday Lunch",
-      "start": "2026-12-10T11:30:00-06:00",
-      "end": "2026-12-10T13:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Real Estate Investor Masterminds (Jean N. and Harold M.)",
-      "location": "Casa Chapala, 9041 Research Blvd Ste 100, Austin, TX 78759",
-      "description": "Weekly Thursday lunch where investors pitch deals and discuss strategy. Re-confirmed on the meetup event page for Dec 10, 2026.",
-      "whosThere": "Investors of all levels, deal pitchers, lenders",
-      "cost": "See link (buy lunch)",
-      "link": "https://www.meetup.com/realestateinvestormasterminds/events/317516203/",
-      "linkLabel": "RSVP"
-    },
-    {
-      "title": "Austin RENC Special Holiday Lunch and Learn",
-      "start": "2026-12-10T12:00:00-06:00",
-      "end": "2026-12-10T14:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Austin Real Estate Networking Club (Shenoah Grove)",
-      "location": "Santa Rita Tex-Mex Cantina, 1206 W 38th St, Austin, TX 78705",
-      "description": "Holiday lunch and learn hosted by club president Shenoah Grove; attendees get the Texas Real Estate Investing Starter Kit free. Date, noon start and venue verified on austinrenc.com; end time not listed (2:00 PM is an estimate). Registration is by contacting the club (info@AustinRENC.com, 512-853-9522). Not posted on the Austin RENC or REIA Austin Meetup pages as of Nov 30.",
-      "whosThere": "Austin RENC and REIA Austin members, local investors, wholesalers and flippers",
-      "cost": "Not listed on the page; first live meeting is free for new visitors",
-      "link": "https://www.austinrenc.com/",
-      "linkLabel": "austinrenc.com"
-    },
-    {
-      "title": "What's Ahead: The 90th Texas Legislative Session",
-      "start": "2026-12-10T15:30:00-06:00",
-      "end": "2026-12-10T18:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "BUILDERS",
-        "DEVELOPERS",
-        "PLANNING"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Austin Chamber of Commerce",
-      "location": "Renaissance Austin Downtown, Austin, TX",
-      "description": "Bipartisan panel of Texas legislators previews priorities for the 90th Legislative Session that convenes January 12, 2027. Program 3:30 to 5:00 followed by a reception; typically sells out.",
-      "whosThere": "Business leaders, developers, public affairs and policy professionals",
-      "cost": "See link",
-      "link": "https://www.austinchamber.com/events/legislative-preview-2026",
-      "linkLabel": "Austin Chamber"
-    },
-    {
-      "title": "2026 AAA Winter Maintenance Huddle",
-      "start": "2026-12-10T16:00:00-06:00",
-      "end": "2026-12-10T19:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Austin Apartment Association",
-      "location": "Moontower Saloon, 10212 Menchaca Rd, Austin, TX 78748",
-      "description": "Celebration of multifamily maintenance staff with networking among maintenance pros and suppliers.",
-      "whosThere": "Multifamily maintenance staff, suppliers",
-      "cost": "Free",
-      "link": "https://www.taa.org/event/2026-aaa-winter-maintenance-huddle/",
-      "linkLabel": "TAA event page"
-    },
-    {
-      "title": "CCIM & CTCAR Joint Holiday Party 2026",
-      "start": "2026-12-10T18:00:00-06:00",
-      "end": "2026-12-10T21:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS",
-        "DEVELOPERS",
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": true,
-      "host": "CCIM Central Texas / CTCAR",
-      "location": "Chateau Bellevue, 708 San Antonio St, Austin, TX 78701",
-      "description": "Combined year-end party of the two main Austin commercial brokerage associations. Largest CRE broker gathering of the season.",
-      "whosThere": "Commercial and land brokers, investors, developers, lenders",
-      "cost": "",
-      "link": "https://ccimtexas.starchapter.com/meetinginfo.php?id=279&ts=1788388655",
-      "linkLabel": "CCIM Central Texas"
-    },
-    {
-      "title": "Leander Planning & Zoning Commission Meeting",
-      "start": "2026-12-10T18:00:00-06:00",
-      "end": "2026-12-10T20:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "BUILDERS",
-        "DEVELOPERS",
-        "PLANNING"
-      ],
-      "verified": false,
-      "priority": false,
-      "host": "City of Leander",
-      "location": "Pat Bryson Municipal Hall, Council Chambers, 201 N Brushy St, Leander, TX 78641",
-      "description": "Regular Planning and Zoning Commission meeting (2nd and 4th Thursdays, 6 p.m.): PUD amendments, plats, rezonings. 4th-Thursday dates Nov 26 and Dec 24 fall on holidays and were not added. Inferred from regular schedule; confirm agenda before attending.",
-      "whosThere": "P&Z commissioners, Leander planning staff, developers, homebuilders",
-      "cost": "free",
-      "link": "https://www.leandertx.gov/564/Planning-Zoning-Commission",
-      "linkLabel": "Leander P&Z Commission"
-    },
-    {
-      "title": "Austin Investor Social Hour",
-      "start": "2026-12-10T18:30:00-06:00",
-      "end": "2026-12-10T20:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Austin Real Estate Investors (Meetup)",
-      "location": "Draught House Pub & Brewery, 4112 Medical Pkwy, Austin, TX 78756 (dedicated tent to the left of the building)",
-      "description": "Casual no-pitch investor social, 2nd Thursday of every month.",
-      "whosThere": "Buy-and-hold investors, flippers, lenders, agents who invest",
-      "cost": "Free",
-      "link": "https://www.meetup.com/meetup-group-yvkzijtj/events/316364079/",
-      "linkLabel": "Austin Investor Social Hour"
-    },
-    {
-      "title": "HBA President's Awards & Board Installation",
-      "start": "2026-12-11T00:00:00-06:00",
-      "end": "2026-12-12T00:00:00-06:00",
-      "allDay": true,
-      "categories": [
-        "BUILDERS",
-        "DEVELOPERS"
-      ],
-      "verified": true,
-      "priority": true,
-      "host": "Home Builders Association of Greater Austin",
-      "location": "Austin, TX (venue TBA)",
-      "description": "HBA's year-end awards celebration installing new leadership and recognizing top builders and associates. Good venue to meet incoming board members who set the association's agenda. Detail page slug indicates a President's Installation and State of the HBA Luncheon; page did not render time or venue.",
-      "whosThere": "Builder and developer executives, HBA board, trade partners",
-      "cost": "See link",
-      "link": "https://web.hbaaustin.com/events/PresidentsInstallation%20%20State%20of%20the%20HBA%20Luncheon-1697/details",
-      "linkLabel": "HBA Austin"
-    },
-    {
-      "title": "Unlock MLS: Matrix Analytics and Reporting (2 CE)",
-      "start": "2026-12-11T10:00:00-06:00",
-      "end": "2026-12-11T12:00:00-06:00",
-      "allDay": false,
-      "categories": [
-        "AGENTS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Austin Board of REALTORS / Unlock MLS",
-      "location": "Not listed; see link (ABoR HQ is 4800 Spicewood Springs Rd, Austin)",
-      "description": "Hands-on class on pulling market analytics and reports out of Matrix. Useful for agents building comps and absorption data for investor clients.",
-      "whosThere": "Unlock MLS subscribers, listing and buyer agents",
-      "cost": "$26 subscribers / $34 non-subscribers",
-      "link": "https://www.unlockmls.com/events",
-      "linkLabel": "Unlock MLS events"
-    },
-    {
-      "title": "Are You Fundable? Saturday Investor Workshop (online)",
-      "start": "2026-12-12T10:00:00-06:00",
-      "end": "2026-12-12T11:30:00-06:00",
-      "allDay": false,
-      "categories": [
-        "INVESTORS"
-      ],
-      "verified": true,
-      "priority": false,
-      "host": "Austin TX Real Estate Investor Group",
-      "location": "Online",
-      "description": "Saturday morning workshop on how lenders evaluate investors and how to position yourself and your deals for financing.",
-      "whosThere": "Austin investors preparing to finance flips, rentals or their first deal",
-      "cost": "Free",
-      "link": "https://www.meetup.com/reiaustin/events/317646035/",
-      "linkLabel": "Meetup event"
-    },
     {
       "title": "Amplify Referral Network Community: Monday Morning Online Networking",
       "start": "2026-12-14T08:00:00-06:00",
@@ -1071,21 +116,58 @@
     {
       "title": "Williamson County Commissioners Court - Regular Meeting",
       "start": "2026-12-15T09:30:00-06:00",
-      "end": "2026-12-15T11:30:00-06:00",
+      "end": "2026-12-15T12:00:00-06:00",
       "allDay": false,
       "categories": [
         "DEVELOPERS",
         "PLANNING"
       ],
-      "verified": false,
+      "verified": true,
       "priority": false,
       "host": "Williamson County",
-      "location": "Williamson County Commissioners Courtroom, 1848 Texas Trail, Georgetown, TX 78626",
-      "description": "Court met Tuesdays at 9:30 a.m. in April 2026 agendas (Apr 14, Apr 21); weekly pattern assumed. Date inferred from a posted recurring schedule or past meeting pattern, not confirmed for this exact date. Check the posted agenda.",
-      "whosThere": "Commissioners, city staff, applicants, public",
-      "cost": "Free, open to the public",
+      "location": "Williamson County Courthouse, Commissioners Courtroom, 710 S. Main St., Georgetown, TX 78626",
+      "description": "Regular session of the Williamson County Commissioners Court. Date verified on the county's Destiny agenda portal, which lists a Dec 15, 2026 regular session agenda.",
+      "whosThere": "County commissioners, county judge, planning and development staff, developers, engineers, residents",
+      "cost": "Free",
       "link": "https://public.destinyhosted.com/94526/agenda/agenda.cfm",
-      "linkLabel": "Agenda portal"
+      "linkLabel": "Williamson County agendas"
+    },
+    {
+      "title": "Capital and Wealth Protection for Real Estate Investors (online, Dec 15 to 16)",
+      "start": "2026-12-15T10:00:00-06:00",
+      "end": "2026-12-15T18:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "INVESTORS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Smart Money Austin / Austin Real Estate Investor Community (Renatus)",
+      "location": "Online via Zoom (also in person at Renatus Studio, Centerville, UT)",
+      "description": "Two day free session on raising and protecting capital for real estate investing, cross posted to the Austin Real Estate Investor Community meetup. Hosted by Renatus, so expect an education program pitch.",
+      "whosThere": "New and intermediate residential investors, mostly remote attendees",
+      "cost": "Free",
+      "link": "https://www.meetup.com/austin-real-estate-investor-community/events/317796880/",
+      "linkLabel": "Meetup event"
+    },
+    {
+      "title": "REIFTW Christmas Networking Party: Ugly Sweaters and White Elephant",
+      "start": "2026-12-15T11:30:00-06:00",
+      "end": "2026-12-15T13:30:00-06:00",
+      "allDay": false,
+      "categories": [
+        "INVESTORS",
+        "DEVELOPERS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Real Estate Investing For The Win (Linda Pedersen)",
+      "location": "Casa Chapala, 9041 Research Blvd #100, Austin, TX 78759",
+      "description": "Holiday lunch for the REIFTW investor and development community with an optional ugly sweater contest and a white elephant gift exchange ($10 to $15 gifts). Runs alongside the regular Tuesday commercial investing lunch at the same venue.",
+      "whosThere": "Commercial and residential investors, developers, lenders and brokers from the REIFTW and Austin Commercial Real Estate Investing Discussion groups",
+      "cost": "Free; buy your own lunch to support the venue",
+      "link": "https://www.meetup.com/reiftw/events/317810468/",
+      "linkLabel": "Meetup event"
     },
     {
       "title": "Austin Commercial Real Estate Investing Discussion (weekly lunch)",
@@ -1221,6 +303,26 @@
       "linkLabel": "Austin ZAP Commission"
     },
     {
+      "title": "Bee Cave Planning and Zoning Commission - Regular Meeting",
+      "start": "2026-12-15T18:00:00-06:00",
+      "end": "2026-12-15T20:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING",
+        "BUILDERS"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "City of Bee Cave",
+      "location": "Bee Cave City Hall, Council Chambers, 4000 Galleria Pkwy., Bee Cave, TX 78738",
+      "description": "Regular meeting of the Bee Cave Planning and Zoning Commission; the city page says 1st and 3rd Tuesdays at 6 pm, though another city page says Tuesdays as needed, so some dates may not be held. Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
+      "cost": "Free",
+      "link": "https://beecavetexas.gov/government/boards_commissions/planning_zoning_commission.php",
+      "linkLabel": "Bee Cave P&Z"
+    },
+    {
       "title": "Georgetown Planning & Zoning Commission Meeting",
       "start": "2026-12-15T18:00:00-06:00",
       "end": "2026-12-15T20:00:00-06:00",
@@ -1277,6 +379,25 @@
       "cost": "Free",
       "link": "https://www.meetup.com/austin-real-estate-investing-free-education-and-mentoring/events/317416883/",
       "linkLabel": "RSVP"
+    },
+    {
+      "title": "Four Rivers REALTORS: The Power of Non-QM Loans (Capital Title of Texas)",
+      "start": "2026-12-16T10:00:00-06:00",
+      "end": "2026-12-16T12:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "AGENTS",
+        "INVESTORS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Four Rivers Association of REALTORS (hosted by Capital Title of Texas)",
+      "location": "Four Rivers Association of REALTORS, San Marcos (room not listed; confirm)",
+      "description": "Lender and title sponsored session on non-QM loan products (bank statement, DSCR, investor loans). Useful for meeting Hays County lenders and agents who work with investor and self-employed borrowers.",
+      "whosThere": "Hays County REALTORS, mortgage lenders, title reps",
+      "cost": "Not listed",
+      "link": "https://www.fourriversrealtors.com/about-us/classes-events",
+      "linkLabel": "Four Rivers calendar"
     },
     {
       "title": "Unlock MLS Forms: The Buyer Representation Agreement (2 CE)",
@@ -1423,7 +544,7 @@
         "PLANNING"
       ],
       "verified": true,
-      "priority": false,
+      "priority": true,
       "host": "Austin Chamber of Commerce",
       "location": "Fairmont Austin, 101 Red River St, Austin, TX 78701",
       "description": "Chamber's year-end economic forecast luncheon. Regional business, banking and economic development leadership in one room.",
@@ -1449,6 +570,24 @@
       "cost": "See link (buy lunch)",
       "link": "https://www.meetup.com/realestateinvestormasterminds/events/317608267/",
       "linkLabel": "RSVP"
+    },
+    {
+      "title": "IREM Austin Webinar: Time Management in the AI Age, Part 2",
+      "start": "2026-12-17T13:00:00-06:00",
+      "end": "2026-12-17T14:30:00-06:00",
+      "allDay": false,
+      "categories": [
+        "INVESTORS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "IREM Austin",
+      "location": "Zoom (virtual)",
+      "description": "Interactive virtual workshop led by Steven Rea, CPM (Northpoint, past IREM Austin president) on building AI workflows for personal productivity. Low effort way to get on the radar of Austin property managers and asset managers who control multifamily and commercial portfolios.",
+      "whosThere": "Property managers, asset managers, CPM candidates, IREM Austin members",
+      "cost": "Free",
+      "link": "https://iremaustin.org/event/time-management-in-the-ai-age-part-2/",
+      "linkLabel": "IREM Austin event page"
     },
     {
       "title": "Milk, Cookies & Closings: Holiday Open House and Toy Drive",
@@ -1676,6 +815,25 @@
       "linkLabel": "Strive Networking"
     },
     {
+      "title": "Amplify Referral Network Community: Monday Morning Online Networking",
+      "start": "2026-12-28T08:00:00-06:00",
+      "end": "2026-12-28T09:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "INVESTORS",
+        "AGENTS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Amplify REI",
+      "location": "Online via Zoom (link visible to RSVPs)",
+      "description": "Free 60 minute weekly Zoom networking hour with introductions, member spotlights, referral exchange and a short financial education topic. The page says the series repeats every Monday through May 26, 2027.",
+      "whosThere": "Real estate investors, agents, lenders and small business owners in the Amplify referral network",
+      "cost": "Free",
+      "link": "https://www.meetup.com/amplify-rei/events/317748569/",
+      "linkLabel": "Meetup event"
+    },
+    {
       "title": "It's All About Your Network: REI Networking Workshop (online)",
       "start": "2026-12-29T11:00:00-06:00",
       "end": "2026-12-29T12:30:00-06:00",
@@ -1882,6 +1040,26 @@
       "linkLabel": "Agendas"
     },
     {
+      "title": "Bee Cave Planning and Zoning Commission - Regular Meeting",
+      "start": "2027-01-05T18:00:00-06:00",
+      "end": "2027-01-05T20:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING",
+        "BUILDERS"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "City of Bee Cave",
+      "location": "Bee Cave City Hall, Council Chambers, 4000 Galleria Pkwy., Bee Cave, TX 78738",
+      "description": "Regular meeting of the Bee Cave Planning and Zoning Commission; the city page says 1st and 3rd Tuesdays at 6 pm, though another city page says Tuesdays as needed, so some dates may not be held. Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
+      "cost": "Free",
+      "link": "https://beecavetexas.gov/government/boards_commissions/planning_zoning_commission.php",
+      "linkLabel": "Bee Cave P&Z"
+    },
+    {
       "title": "Georgetown Planning & Zoning Commission Meeting",
       "start": "2027-01-05T18:00:00-06:00",
       "end": "2027-01-05T20:00:00-06:00",
@@ -2080,7 +1258,7 @@
         "INVESTORS"
       ],
       "verified": true,
-      "priority": false,
+      "priority": true,
       "host": "Real Estate Investing For The Win (Linda Pedersen) with Austin Commercial Real Estate Investing Discussion",
       "location": "Casa Chapala, 9041 Research Blvd #100, Austin, TX 78759",
       "description": "Monthly second-Tuesday lunch series following two active Central Texas developments, an RV resort at McKinney Roughs and a retail project in Buda, through real numbers and decisions. No paid program; buy lunch to support the venue.",
@@ -2088,6 +1266,44 @@
       "cost": "Free; purchase lunch",
       "link": "https://www.meetup.com/reiftw/events/fzdqbvykccbqb/",
       "linkLabel": "REIFTW"
+    },
+    {
+      "title": "IREM Austin January 2027 Monthly Luncheon",
+      "start": "2027-01-12T11:30:00-06:00",
+      "end": "2027-01-12T13:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "INVESTORS",
+        "DEVELOPERS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "IREM Austin",
+      "location": "Headliners Club, 221 W 6th St, Suite 2100, Austin, TX 78701",
+      "description": "Monthly luncheon of the Institute of Real Estate Management Austin chapter; program details listed as coming soon. Registration closes Jan 7 at noon. Parking in the attached Procore Tower garage. Good room for meeting owners, asset managers and property managers of Austin multifamily and commercial assets.",
+      "whosThere": "Property and asset managers, owners, vendors, IREM members",
+      "cost": "$60 to $75",
+      "link": "https://iremaustin.org/event/january-2027-monthly-luncheon/",
+      "linkLabel": "IREM Austin event page"
+    },
+    {
+      "title": "Austin Commercial Real Estate Investing Discussion (weekly lunch)",
+      "start": "2027-01-12T11:45:00-06:00",
+      "end": "2027-01-12T13:15:00-06:00",
+      "allDay": false,
+      "categories": [
+        "INVESTORS",
+        "DEVELOPERS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Commercial Real Estate Investing Discussion Group (Ken Harris; leadership passing to Linda Pedersen of REIFTW)",
+      "location": "Casa Chapala, 9041 Research Blvd Ste 100, Austin, TX 78759",
+      "description": "Weekly Tuesday lunch for commercial property investors of all levels with a focus on apartment deals, with introductions, Q and A and occasional guest speakers. The REIFTW Behind the Deal case study session is scheduled at the same venue on this date, so expect a combined crowd.",
+      "whosThere": "Commercial and multifamily investors, syndicators, lenders and brokers",
+      "cost": "Buy a buffet lunch or pay a $10 service fee (includes iced tea and water)",
+      "link": "https://www.meetup.com/austincommercialrealestateinvesting-com/events/fdjrktykccbqb/",
+      "linkLabel": "Meetup event"
     },
     {
       "title": "Austin Planning Commission - Regular Meeting",
@@ -2149,21 +1365,21 @@
     {
       "title": "San Marcos Planning & Zoning Commission Meeting",
       "start": "2027-01-12T18:00:00-06:00",
-      "end": "2027-01-12T21:00:00-06:00",
+      "end": "2027-01-12T20:00:00-06:00",
       "allDay": false,
       "categories": [
         "DEVELOPERS",
         "PLANNING"
       ],
-      "verified": false,
+      "verified": true,
       "priority": false,
       "host": "City of San Marcos",
-      "location": "City Council Chambers, 630 East Hopkins Street, San Marcos, TX 78666",
-      "description": "Regular hybrid Planning and Zoning Commission meeting on zoning, plats, and code amendments. Date inferred from the posted regular schedule (2nd and 4th Tuesday, 6 p.m., per posted 2026 agendas); confirm agenda before attending.",
-      "whosThere": "Planning commissioners, city planning staff, developers, land use attorneys, and residents",
+      "location": "San Marcos City Hall, Council Chambers, 630 E. Hopkins St., San Marcos, TX 78666",
+      "description": "Regular meeting of the San Marcos Planning and Zoning Commission (2nd and 4th Tuesdays at 6 pm). Date verified on the city's P&Z page, which lists Tue, Jan 12 as an upcoming meeting.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
       "cost": "Free",
       "link": "https://www.sanmarcostx.gov/585/Planning-Zoning-Commission",
-      "linkLabel": "P&Z Commission page"
+      "linkLabel": "San Marcos P&Z"
     },
     {
       "title": "Kyle Planning & Zoning Commission Meeting",
@@ -2197,7 +1413,7 @@
         "AGENTS"
       ],
       "verified": true,
-      "priority": false,
+      "priority": true,
       "host": "The Founders Club",
       "location": "Corner Bar, 1901 South Lamar Blvd, Austin, TX 78704",
       "description": "Welcome 7:00 to 7:30, one-minute live pitches (no slides) 7:30 to 8:30, open networking 8:30 to 9:30. Limited to 50 spots, 21 and over, WhatsApp group for registrants. Verified on Eventbrite. The same night is also posted under four other titles (Real Estate and Construction Business Networking, Real Estate and Construction Industry Networking, Future of Real Estate and PropTech Networking Night, Real Estate Industry Professionals Networking and Pitch); treat them as one event.",
@@ -2205,6 +1421,44 @@
       "cost": "Free ticket; one drink purchase required at the bar (complimentary welcome drink)",
       "link": "https://www.eventbrite.com/e/austin-real-estate-construction-pitch-networking-event-tickets-2005077683326",
       "linkLabel": "Eventbrite"
+    },
+    {
+      "title": "Kyle Chamber Business Over Breakfast (January)",
+      "start": "2027-01-13T08:15:00-06:00",
+      "end": "2027-01-13T09:30:00-06:00",
+      "allDay": false,
+      "categories": [
+        "BUILDERS",
+        "INVESTORS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Kyle Area Chamber of Commerce and Visitors Bureau",
+      "location": "Plum Creek Golf Course, Mocking Bird Room, 4301 Benner Rd, Kyle, TX 78640",
+      "description": "Monthly morning networking breakfast where Hays County business owners share company updates and build referral relationships. Useful for meeting Kyle and Buda contractors, lenders and title reps.",
+      "whosThere": "Kyle and Buda small business owners, real estate and title professionals, builders and chamber members",
+      "cost": "$15 members / $25 guests ($10 / $20 early registration through Jan 6)",
+      "link": "https://www.kylechamber.org/events/details/business-over-breakfast-26223",
+      "linkLabel": "Kyle Chamber event"
+    },
+    {
+      "title": "ACRES January 2027 Luncheon",
+      "start": "2027-01-13T11:30:00-06:00",
+      "end": "2027-01-13T13:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "INVESTORS"
+      ],
+      "verified": true,
+      "priority": true,
+      "host": "Austin Commercial Real Estate Society (ACRES)",
+      "location": "County Line on the Hill, 6500 West Bee Cave Rd, Austin, TX",
+      "description": "Monthly luncheon of ACRES, a long running invitation style society of Austin commercial brokers, developers and lenders. Guests must be sponsored by a current member; registration closes Jan 11 at noon. Strong room for meeting land brokers, developers and lenders.",
+      "whosThere": "Commercial brokers, developers, lenders, title and legal professionals (members and member guests)",
+      "cost": "Guest $50 (guest of current ACRES member only); member price not listed",
+      "link": "https://austin-acres.com/event-6936784",
+      "linkLabel": "ACRES event page"
     },
     {
       "title": "Trades Together: Construction Business Networking",
@@ -2281,6 +1535,24 @@
       "linkLabel": "Register"
     },
     {
+      "title": "ABoR Flex Listings Workshop",
+      "start": "2027-01-14T10:00:00-06:00",
+      "end": "2027-01-14T12:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "AGENTS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Board of REALTORS / Unlock MLS",
+      "location": "4800 Spicewood Springs Rd, Austin, TX 78759",
+      "description": "Hands on workshop on entering and managing listings in the Flex MLS system. Routine MLS training; useful for agents listing lots or new construction.",
+      "whosThere": "Unlock MLS subscribers, listing agents",
+      "cost": "Free (Subscriber); $34 (Non-Subscriber)",
+      "link": "https://www.unlockmls.com/class/flex-listings-workshop",
+      "linkLabel": "Unlock MLS class page"
+    },
+    {
       "title": "Leander Planning & Zoning Commission Meeting",
       "start": "2027-01-14T18:00:00-06:00",
       "end": "2027-01-14T21:00:00-06:00",
@@ -2320,7 +1592,7 @@
     {
       "title": "Five Points Installation & Awards Banquet",
       "start": "2027-01-14T18:30:00-06:00",
-      "end": "2027-01-14T22:00:00-06:00",
+      "end": "2027-01-14T21:00:00-06:00",
       "allDay": false,
       "categories": [
         "AGENTS"
@@ -2329,11 +1601,29 @@
       "priority": false,
       "host": "Five Points Board of REALTORS (formerly Williamson County Association of REALTORS)",
       "location": "Wish Well House, 511 S Main St, Georgetown, TX 78626",
-      "description": "Evening banquet installing the 2027 leadership team and presenting member awards, with cocktails and a three-course Southern dinner. Attire is Western elegance.",
+      "description": "Annual installation of 2027 officers and directors plus awards for Williamson and Bastrop county REALTORS. Networking with the top producing agents, lenders and title reps north of Austin. Correction: Eventbrite lists the venue as 511 S Main St and the event as free; end time not listed.",
       "whosThere": "Williamson County REALTORS, brokers and affiliate partners",
       "cost": "$75",
       "link": "https://www.eventbrite.com/e/installation-awards-banquet-tickets-2004390553101",
       "linkLabel": "Five Points REALTORS"
+    },
+    {
+      "title": "ABoR MLS Open Lab",
+      "start": "2027-01-15T10:00:00-06:00",
+      "end": "2027-01-15T12:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "AGENTS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Board of REALTORS / Unlock MLS",
+      "location": "Not listed (ABoR, 4800 Spicewood Springs Rd, Austin likely)",
+      "description": "Drop in lab with Unlock MLS trainers for listing, search and data questions. Routine MLS support session.",
+      "whosThere": "Unlock MLS subscribers",
+      "cost": "Free",
+      "link": "https://www.unlockmls.com/class/mls-open-lab",
+      "linkLabel": "Unlock MLS class page"
     },
     {
       "title": "Hays County Commissioners Court",
@@ -2431,6 +1721,26 @@
       "linkLabel": "Agendas"
     },
     {
+      "title": "Bee Cave Planning and Zoning Commission - Regular Meeting",
+      "start": "2027-01-19T18:00:00-06:00",
+      "end": "2027-01-19T20:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING",
+        "BUILDERS"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "City of Bee Cave",
+      "location": "Bee Cave City Hall, Council Chambers, 4000 Galleria Pkwy., Bee Cave, TX 78738",
+      "description": "Regular meeting of the Bee Cave Planning and Zoning Commission; the city page says 1st and 3rd Tuesdays at 6 pm, though another city page says Tuesdays as needed, so some dates may not be held. Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
+      "cost": "Free",
+      "link": "https://beecavetexas.gov/government/boards_commissions/planning_zoning_commission.php",
+      "linkLabel": "Bee Cave P&Z"
+    },
+    {
       "title": "Georgetown Planning & Zoning Commission Meeting",
       "start": "2027-01-19T18:00:00-06:00",
       "end": "2027-01-19T21:00:00-06:00",
@@ -2491,6 +1801,24 @@
       "linkLabel": "RSVP"
     },
     {
+      "title": "ABoR New Member Orientation (January, second session)",
+      "start": "2027-01-20T09:00:00-06:00",
+      "end": "2027-01-20T12:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "AGENTS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Board of REALTORS / Unlock MLS",
+      "location": "4800 Spicewood Springs Rd, Austin, TX 78759",
+      "description": "Required orientation for new ABoR members covering association services, MLS rules and advocacy. Second January session after the Jan 8 one already listed.",
+      "whosThere": "Newly licensed agents and new ABoR members",
+      "cost": "Free",
+      "link": "https://www.unlockmls.com/class/new-member-orientation-6",
+      "linkLabel": "Unlock MLS class page"
+    },
+    {
       "title": "TAA Webinar: What to Expect from the 90th Texas Legislative Session",
       "start": "2027-01-20T10:30:00-06:00",
       "end": "2027-01-20T11:45:00-06:00",
@@ -2528,6 +1856,25 @@
       "cost": "Free; first drink complimentary",
       "link": "https://www.kylechamber.org/events/details/hump-day-happy-hour-with-hays-home-team-your-first-drink-is-on-us-01-20-2027-26015",
       "linkLabel": "Details"
+    },
+    {
+      "title": "ABoR: Short Sales & Foreclosures, What Real Estate Professionals Need to Know (8 CE)",
+      "start": "2027-01-21T08:30:00-06:00",
+      "end": "2027-01-21T17:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "AGENTS",
+        "INVESTORS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Board of REALTORS / Unlock MLS",
+      "location": "Not listed (ABoR, 4800 Spicewood Springs Rd, Austin likely)",
+      "description": "Full day 8 hour CE course on short sales, foreclosure and REO transactions. Relevant for agents and investors sourcing distressed lots and homes as Austin prices soften; attendees tend to be investor focused agents.",
+      "whosThere": "REALTORS, investor agents, distressed property specialists",
+      "cost": "$135 (Member); $150 (Non-Member)",
+      "link": "https://www.unlockmls.com/class/short-sales-and-foreclosures-what-real-estate-professionals-need-to-know",
+      "linkLabel": "Unlock MLS class page"
     },
     {
       "title": "Buda/Hays County Commercial Property Information Exchange",
@@ -2568,6 +1915,25 @@
       "linkLabel": "Register"
     },
     {
+      "title": "ABoR: RPR (REALTORS Property Resource) Class",
+      "start": "2027-01-21T10:00:00-06:00",
+      "end": "2027-01-21T12:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "AGENTS",
+        "INVESTORS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Board of REALTORS / Unlock MLS",
+      "location": "Not listed (ABoR, 4800 Spicewood Springs Rd, Austin likely)",
+      "description": "Training on the RPR property data platform, including parcel, ownership, valuation and market reports. Useful for pulling lot and owner data on infill parcels.",
+      "whosThere": "Unlock MLS subscribers, REALTORS",
+      "cost": "Free (Subscriber); $34 (Non-Subscriber)",
+      "link": "https://www.unlockmls.com/class/rpr-r-realtors-r-property-resource-r",
+      "linkLabel": "Unlock MLS class page"
+    },
+    {
       "title": "ABoR GBA Network Hour",
       "start": "2027-01-21T11:00:00-06:00",
       "end": "2027-01-21T12:00:00-06:00",
@@ -2604,6 +1970,43 @@
       "linkLabel": "Curative Investor meetups"
     },
     {
+      "title": "BOMA International 2027 Winter Business Meeting (Austin)",
+      "start": "2027-01-22T08:00:00-06:00",
+      "end": "2027-01-25T17:00:00-06:00",
+      "allDay": true,
+      "categories": [
+        "INVESTORS",
+        "DEVELOPERS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "BOMA International (hosted in Austin, with BOMA Austin local leaders)",
+      "location": "Omni Barton Creek Resort & Spa, 8212 Barton Club Drive, Austin, TX 78735",
+      "description": "National gathering of commercial building owners and managers held in Austin this year, with committee meetings, regional lunches and Board of Governors sessions; a pre-conference golf tournament benefiting BOMAPAC and a leadership reception are on Thursday Jan 21. Rare chance to meet national office and industrial owners while they are in town. Registration fee not listed; hotel block $339 per night before Dec 29.",
+      "whosThere": "Commercial building owners, property managers, BOMA chapter leaders and executives from across the US",
+      "cost": "Registration via Whova; fee not listed",
+      "link": "https://boma.org/winter-business-meeting/",
+      "linkLabel": "BOMA event page"
+    },
+    {
+      "title": "ABoR: TREC Legal Update I (4 CE)",
+      "start": "2027-01-22T09:00:00-06:00",
+      "end": "2027-01-22T13:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "AGENTS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Board of REALTORS / Unlock MLS",
+      "location": "Not listed (ABoR, 4800 Spicewood Springs Rd, Austin likely)",
+      "description": "Required TREC legal update CE covering current Texas license law and contract changes. Routine CE, but a well attended room of active agents.",
+      "whosThere": "Texas license holders renewing CE",
+      "cost": "$10 (Subscriber); $68 (Non-Subscriber)",
+      "link": "https://www.unlockmls.com/class/trec-legal-update-i-3801",
+      "linkLabel": "Unlock MLS class page"
+    },
+    {
       "title": "AIM: Austin Investment Meetup Happy Hour (monthly)",
       "start": "2027-01-22T18:00:00-06:00",
       "end": "2027-01-22T21:00:00-06:00",
@@ -2620,6 +2023,61 @@
       "cost": "Free",
       "link": "https://posh.vip/g/aim",
       "linkLabel": "AIM on Posh"
+    },
+    {
+      "title": "Austin Commercial Real Estate SuperLadies Meetup",
+      "start": "2027-01-23T13:30:00-06:00",
+      "end": "2027-01-23T15:30:00-06:00",
+      "allDay": false,
+      "categories": [
+        "INVESTORS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Real Estate SuperLadies Meetup Group (Prolet M. and Lucy Z.)",
+      "location": "Capital One Cafe at the Domain, 11801 Domain Blvd, Suite 160, Austin, TX 78758",
+      "description": "Small private monthly meetup for women who invest in commercial real estate, including sponsors, operators, passive investors and newcomers. Members share market insights, review each other's properties and build connections.",
+      "whosThere": "Women commercial real estate investors, syndication sponsors and passive investors",
+      "cost": "Not listed (typically free; RSVP on Meetup)",
+      "link": "https://www.meetup.com/austin-real-estate-superladies-meetup-group/events/317804433/",
+      "linkLabel": "Meetup event"
+    },
+    {
+      "title": "ABoR: Introduction to Matrix (3 CE)",
+      "start": "2027-01-25T09:00:00-06:00",
+      "end": "2027-01-25T12:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "AGENTS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Board of REALTORS / Unlock MLS",
+      "location": "Not listed (ABoR, 4800 Spicewood Springs Rd, Austin likely)",
+      "description": "Introductory class on the Matrix MLS system for new subscribers. Routine MLS training.",
+      "whosThere": "New Unlock MLS subscribers",
+      "cost": "Free (Subscriber); $51 (Non-Subscriber)",
+      "link": "https://www.unlockmls.com/class/introduction-to-matrix-8492",
+      "linkLabel": "Unlock MLS class page"
+    },
+    {
+      "title": "Austin City Council Work Session",
+      "start": "2027-01-26T09:00:00-06:00",
+      "end": "2027-01-26T13:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "City of Austin",
+      "location": "Austin City Hall, Boards and Commissions Room 1101, 301 W. Second St., Austin, TX 78701",
+      "description": "Council work session held the Tuesday before the regular Thursday meeting; briefings and discussion on upcoming agenda items including zoning and land development code topics. Date verified on the adopted 2027 Council Meeting Schedule; the 9 am start is the usual time, confirm on the posted agenda.",
+      "whosThere": "Council members, city staff, developers, land use attorneys, advocates, residents",
+      "cost": "Free",
+      "link": "https://services.austintexas.gov/edims/document.cfm?id=483052",
+      "linkLabel": "2027 Council meeting schedule"
     },
     {
       "title": "Hays County Commissioners Court - Regular Session",
@@ -2677,6 +2135,26 @@
       "cost": "free",
       "link": "https://www.wilcotx.gov/1",
       "linkLabel": "Commissioners Court"
+    },
+    {
+      "title": "Kyle Chamber 2027 Economic Growth Summit Luncheon",
+      "start": "2027-01-26T11:00:00-06:00",
+      "end": "2027-01-26T13:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING",
+        "BUILDERS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Kyle Area Chamber of Commerce and Visitors Bureau",
+      "location": "Texas Old Town, Sage Hall, 1205 Roland Ln, Kyle, TX 78640",
+      "description": "Annual luncheon on economic growth and development in Kyle and northern Hays County; doors at 11:00, lunch buffet 11:30, program at noon. Speakers were not yet announced at the time of research.",
+      "whosThere": "Kyle city and EDC leaders, developers, builders, brokers, bankers and chamber members",
+      "cost": "$35 members / $45 non-members; tables of 8 $250 / $315",
+      "link": "https://www.kylechamber.org/events/details/2027-economic-growth-summit-luncheon-26235",
+      "linkLabel": "Kyle Chamber event"
     },
     {
       "title": "Austin Commercial Real Estate Investing Discussion (weekly lunch)",
@@ -2976,8 +2454,8 @@
       "verified": true,
       "priority": true,
       "host": "Bisnow",
-      "location": "Austin (venue to be announced)",
-      "description": "Morning summit on Central Texas industrial, logistics and flex development with owners, occupiers and capital providers. Bisnow event page confirms Tuesday Feb 2, 2027, 8 AM to noon, Austin venue to be announced.",
+      "location": "The Westin Austin at The Domain, 11301 Domain Drive, Austin, TX 78758 (page also says venue announcing soon; confirm)",
+      "description": "Half day summit on Central Texas industrial: panels on buying the dip (capital, land and submarkets poised to recover), advanced manufacturing demand, and the 2027 outlook for owners, tenants and developers, with speakers from VanTrust, United Properties, Headwater, Clarion, Titan Development, ARCO/Murray, Stream, Sansone and Prologis. Covers Georgetown, SH-130, Hays County and east Austin submarkets. Correction: ends 12:00 PM; venue added.",
       "whosThere": "industrial developers, owners, manufacturers, logistics operators, lenders, brokers, GCs",
       "cost": "$145 general admission through Dec 31, then $160",
       "link": "https://www.bisnow.com/events/austin/industrial/austin-industrial-10550",
@@ -3079,6 +2557,26 @@
       "linkLabel": "Agendas"
     },
     {
+      "title": "Bee Cave Planning and Zoning Commission - Regular Meeting",
+      "start": "2027-02-02T18:00:00-06:00",
+      "end": "2027-02-02T20:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING",
+        "BUILDERS"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "City of Bee Cave",
+      "location": "Bee Cave City Hall, Council Chambers, 4000 Galleria Pkwy., Bee Cave, TX 78738",
+      "description": "Regular meeting of the Bee Cave Planning and Zoning Commission; the city page says 1st and 3rd Tuesdays at 6 pm, though another city page says Tuesdays as needed, so some dates may not be held. Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
+      "cost": "Free",
+      "link": "https://beecavetexas.gov/government/boards_commissions/planning_zoning_commission.php",
+      "linkLabel": "Bee Cave P&Z"
+    },
+    {
       "title": "Georgetown Planning and Zoning Commission - Regular Meeting",
       "start": "2027-02-02T18:00:00-06:00",
       "end": "2027-02-02T21:00:00-06:00",
@@ -3127,7 +2625,7 @@
       "verified": true,
       "priority": false,
       "host": "Austin Board of REALTORS",
-      "location": "Austin (location not listed; registration via whitelabeltraining.org)",
+      "location": "Not listed; see unlockmls.com/brokerseries for schedule and venue",
       "description": "Ten-module course for agents, team leaders and brokers on planning, setting up and launching a sponsoring brokerage; Feb 3 is the listed start date and session times are on a separate 2027 schedule page. Confirmed on unlockmls.com class page.",
       "whosThere": "team leaders, aspiring and designated brokers",
       "cost": "$1,500",
@@ -3166,30 +2664,11 @@
       "priority": false,
       "host": "Texas Apartment Association with Austin Apartment Association",
       "location": "AT&T Hotel and Conference Center, 1900 University Ave, Austin, TX 78705, then Texas Capitol",
-      "description": "Rental housing industry advocacy day: breakfast briefing at 7:45, Capitol meetings 10:30 to 4:00, legislative reception 5:00 to 6:30; TAA notes the date moved from Tuesday to Wednesday Feb 3. Confirmed on taa.org and austinaptassoc.com; AAA members register by Jan 26.",
+      "description": "Rental housing industry advocacy day: breakfast and check in from 7:45 AM, meetings with House and Senate members 10:30 AM to 4:00 PM at the Capitol, legislative reception 5:00 to 6:30 PM. AAA members must register by Jan 26 and are assigned meetings by home district. Correction: confirmed 7:45 AM start and 6:30 PM reception end; TAA lists cost as free.",
       "whosThere": "apartment owners, developers, management execs, association staff, legislators",
       "cost": "Free (register through local association)",
       "link": "https://www.taa.org/event/taas-2027-day-at-the-capitol/",
       "linkLabel": "Register"
-    },
-    {
-      "title": "Five Points Super Bowl of Builders",
-      "start": "2027-02-05T00:00:00-06:00",
-      "end": "2027-02-05T23:59:00-06:00",
-      "allDay": true,
-      "categories": [
-        "BUILDERS",
-        "AGENTS"
-      ],
-      "verified": false,
-      "priority": false,
-      "host": "Five Points Board of REALTORS (formerly Williamson County Association of REALTORS)",
-      "location": "Not listed",
-      "description": "Annual builder showcase connecting Williamson County REALTORS with area home builders. Listed in the 2026 Events Schedule PDF; year inferred and time not posted.",
-      "whosThere": "REALTORS and new home builder sales teams",
-      "cost": "See link",
-      "link": "https://fivepointsrealtors.com/calendar/",
-      "linkLabel": "Five Points REALTORS"
     },
     {
       "title": "Hays County Commercial Real Estate Opportunities Group: Monthly Meetup",
@@ -3209,6 +2688,25 @@
       "cost": "See link",
       "link": "https://www.meetup.com/hays-county-commercial-real-estate-meetup-group/events/",
       "linkLabel": "Meetup group events"
+    },
+    {
+      "title": "Austin City Council Work Session",
+      "start": "2027-02-09T09:00:00-06:00",
+      "end": "2027-02-09T13:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "City of Austin",
+      "location": "Austin City Hall, Boards and Commissions Room 1101, 301 W. Second St., Austin, TX 78701",
+      "description": "Council work session held the Tuesday before the regular Thursday meeting; briefings and discussion on upcoming agenda items including zoning and land development code topics. Date verified on the adopted 2027 Council Meeting Schedule; the 9 am start is the usual time, confirm on the posted agenda.",
+      "whosThere": "Council members, city staff, developers, land use attorneys, advocates, residents",
+      "cost": "Free",
+      "link": "https://services.austintexas.gov/edims/document.cfm?id=483052",
+      "linkLabel": "2027 Council meeting schedule"
     },
     {
       "title": "Hays County Commissioners Court - Regular Session",
@@ -3303,6 +2801,25 @@
       "cost": "Free; purchase lunch",
       "link": "https://www.meetup.com/reiftw/events/fzdqbvykcdbmb/",
       "linkLabel": "REIFTW"
+    },
+    {
+      "title": "Austin Commercial Real Estate Investing Discussion (weekly lunch)",
+      "start": "2027-02-09T11:45:00-06:00",
+      "end": "2027-02-09T13:15:00-06:00",
+      "allDay": false,
+      "categories": [
+        "INVESTORS",
+        "DEVELOPERS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Commercial Real Estate Investing Discussion Group (Ken Harris; leadership passing to Linda Pedersen of REIFTW)",
+      "location": "Casa Chapala, 9041 Research Blvd Ste 100, Austin, TX 78759",
+      "description": "Weekly Tuesday lunch for commercial property investors of all levels with a focus on apartment deals, with introductions, Q and A and occasional guest speakers. The REIFTW Behind the Deal case study session is scheduled at the same venue on this date, so expect a combined crowd.",
+      "whosThere": "Commercial and multifamily investors, syndicators, lenders and brokers",
+      "cost": "Buy a buffet lunch or pay a $10 service fee (includes iced tea and water)",
+      "link": "https://www.meetup.com/austincommercialrealestateinvesting-com/events/fdjrktykcdbmb/",
+      "linkLabel": "Meetup event"
     },
     {
       "title": "Austin Planning Commission - Regular Meeting",
@@ -3400,6 +2917,25 @@
       "linkLabel": "Agendas"
     },
     {
+      "title": "Kyle Chamber Business Over Breakfast (February)",
+      "start": "2027-02-10T08:15:00-06:00",
+      "end": "2027-02-10T09:30:00-06:00",
+      "allDay": false,
+      "categories": [
+        "BUILDERS",
+        "INVESTORS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Kyle Area Chamber of Commerce and Visitors Bureau",
+      "location": "Kyle, TX (January session was at Plum Creek Golf Course, 4301 Benner Rd; confirm venue on the event page)",
+      "description": "Monthly morning networking breakfast where Hays County business owners share company updates and build referral relationships. Date confirmed on the chamber calendar; time and venue carried over from the January session, confirm before attending.",
+      "whosThere": "Kyle and Buda small business owners, real estate and title professionals, builders and chamber members",
+      "cost": "$15 members / $25 guests (early registration discount usually available)",
+      "link": "https://www.kylechamber.org/events/details/business-over-breakfast-02-10-2027-26224",
+      "linkLabel": "Kyle Chamber event"
+    },
+    {
       "title": "Austin City Council Regular Meeting (zoning cases)",
       "start": "2027-02-11T10:00:00-06:00",
       "end": "2027-02-11T18:00:00-06:00",
@@ -3417,6 +2953,25 @@
       "cost": "Free (public meeting)",
       "link": "https://services.austintexas.gov/edims/document.cfm?id=483052",
       "linkLabel": "2027 Council Meeting Schedule (PDF)"
+    },
+    {
+      "title": "Five Points Super Bowl of Builders",
+      "start": "2027-02-11T10:00:00-06:00",
+      "end": "2027-02-11T15:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "BUILDERS",
+        "AGENTS"
+      ],
+      "verified": true,
+      "priority": true,
+      "host": "Five Points Board of REALTORS (formerly Williamson County Association of REALTORS)",
+      "location": "United Heritage Center at the Dell Diamond, 3400 E. Palm Valley Blvd., Round Rock, TX 78665",
+      "description": "All day new home expo where Williamson County builders show new communities, upcoming developments and incentives to agents, with lenders, title reps and inspectors exhibiting. One of the best single rooms for meeting production and custom builders active in Round Rock, Georgetown, Hutto and Leander. Correction: date is Thu Feb 11, 2027 (not Feb 5), 10 AM to 3 PM, free registration.",
+      "whosThere": "Home builders and their sales teams, REALTORS, lenders, title companies, inspectors",
+      "cost": "Free",
+      "link": "https://www.eventbrite.com/e/2027-super-bowl-of-builders-tickets-2006136359856",
+      "linkLabel": "Eventbrite"
     },
     {
       "title": "Leander Planning and Zoning Commission - Regular Meeting",
@@ -3488,7 +3043,7 @@
       "priority": true,
       "host": "Home Builders Association of Greater Austin",
       "location": "Renaissance Austin Hotel, Austin",
-      "description": "The region's largest residential construction and development forecast, featuring NAHB Chief Economist Dr. Robert Dietz and Eldon Rude of 360 Analytics. Date and venue confirmed on hbaaustin.com events page; time and pricing not yet posted and the event typically sells out.",
+      "description": "HBA's flagship annual forecast with Dr. Robert Dietz, NAHB Chief Economist, and Eldon Rude of 360 Real Estate Analytics on Austin area starts, lot supply and pricing. The largest annual gathering of Austin builders, developers, lot suppliers and lenders. Correction: venue confirmed as Renaissance Austin; time and cost not yet listed (HBA event system did not load).",
       "whosThere": "builders, lot developers, lenders, land brokers, title and mortgage execs",
       "cost": "See link",
       "link": "https://web.hbaaustin.com/events/2024Annual%20Housing%20Forecast-1745/details",
@@ -3587,6 +3142,26 @@
       "linkLabel": "Agendas"
     },
     {
+      "title": "Bee Cave Planning and Zoning Commission - Regular Meeting",
+      "start": "2027-02-16T18:00:00-06:00",
+      "end": "2027-02-16T20:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING",
+        "BUILDERS"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "City of Bee Cave",
+      "location": "Bee Cave City Hall, Council Chambers, 4000 Galleria Pkwy., Bee Cave, TX 78738",
+      "description": "Regular meeting of the Bee Cave Planning and Zoning Commission; the city page says 1st and 3rd Tuesdays at 6 pm, though another city page says Tuesdays as needed, so some dates may not be held. Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
+      "cost": "Free",
+      "link": "https://beecavetexas.gov/government/boards_commissions/planning_zoning_commission.php",
+      "linkLabel": "Bee Cave P&Z"
+    },
+    {
       "title": "Georgetown Planning & Zoning Commission - Regular Meeting",
       "start": "2027-02-16T18:00:00-06:00",
       "end": "2027-02-16T20:00:00-06:00",
@@ -3643,6 +3218,25 @@
       "cost": "Free",
       "link": "https://wegottickets.com/f/28721",
       "linkLabel": "Free ticket (WeGotTickets)"
+    },
+    {
+      "title": "ACRES Nash Phillips Award Luncheon",
+      "start": "2027-02-17T11:30:00-06:00",
+      "end": "2027-02-17T13:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "INVESTORS"
+      ],
+      "verified": true,
+      "priority": true,
+      "host": "Austin Commercial Real Estate Society (ACRES)",
+      "location": "Headliners Club, 221 W 6th St, 21st Floor, Austin, TX 78701",
+      "description": "ACRES presents its annual Nash Phillips Award to a Central Texas businessperson who has significantly influenced the real estate industry with high ethics. Draws the senior tier of Austin developers, brokers and lenders. Guests must be sponsored by a member; registration closes Feb 12 at noon.",
+      "whosThere": "Senior commercial brokers, developers, lenders, long time Austin real estate leaders",
+      "cost": "Guest $50 (guest of current ACRES member only); member price not listed",
+      "link": "https://austin-acres.com/event-6936800",
+      "linkLabel": "ACRES event page"
     },
     {
       "title": "Hump Day Happy Hour with Hays Home Team",
@@ -3721,6 +3315,25 @@
       "linkLabel": "Register"
     },
     {
+      "title": "AAA 2027 ELEVATE: Inspiring & Empowering Multifamily (Installation Gala)",
+      "start": "2027-02-18T18:00:00-06:00",
+      "end": "2027-02-18T22:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "INVESTORS",
+        "DEVELOPERS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Apartment Association",
+      "location": "Lakeway Resort & Spa, 101 Lakeway Drive, Austin, TX 78734",
+      "description": "AAA's annual installation evening swearing in the 2027 officers and board, recognizing the 2026 president, Leadership Lyceum graduates, Solt Scholarship recipients and Association Award winners. Semi-formal to business formal; open to AAA members. Good for meeting multifamily owners, developers and management executives. No refunds within 10 days of the event.",
+      "whosThere": "Multifamily owners, developers, management company executives, supplier partners, AAA board",
+      "cost": "Not listed; register on event page",
+      "link": "https://www.austinaptassoc.com/events/2027-elevate---inspiring-and-empowering-multifamily",
+      "linkLabel": "AAA event page"
+    },
+    {
       "title": "Curative Investor Meetup (monthly)",
       "start": "2027-02-18T18:00:00-06:00",
       "end": "2027-02-18T20:00:00-06:00",
@@ -3737,6 +3350,25 @@
       "cost": "Free",
       "link": "https://curativeinvestor.com/meetups",
       "linkLabel": "Curative Investor meetups"
+    },
+    {
+      "title": "Austin City Council Work Session",
+      "start": "2027-02-23T09:00:00-06:00",
+      "end": "2027-02-23T13:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "City of Austin",
+      "location": "Austin City Hall, Boards and Commissions Room 1101, 301 W. Second St., Austin, TX 78701",
+      "description": "Council work session held the Tuesday before the regular Thursday meeting; briefings and discussion on upcoming agenda items including zoning and land development code topics. Date verified on the adopted 2027 Council Meeting Schedule; the 9 am start is the usual time, confirm on the posted agenda.",
+      "whosThere": "Council members, city staff, developers, land use attorneys, advocates, residents",
+      "cost": "Free",
+      "link": "https://services.austintexas.gov/edims/document.cfm?id=483052",
+      "linkLabel": "2027 Council meeting schedule"
     },
     {
       "title": "Hays County Commissioners Court - Regular Session",
@@ -4038,6 +3670,24 @@
       "linkLabel": "Eventbrite"
     },
     {
+      "title": "Austin Commercial Real Estate SuperLadies Meetup",
+      "start": "2027-02-27T13:30:00-06:00",
+      "end": "2027-02-27T15:30:00-06:00",
+      "allDay": false,
+      "categories": [
+        "INVESTORS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Real Estate SuperLadies Meetup Group (Prolet M. and Lucy Z.)",
+      "location": "Capital One Cafe at the Domain, 11801 Domain Blvd, Suite 160, Austin, TX 78758",
+      "description": "Small private monthly networking and education meetup for women who invest in commercial real estate, whether active, passive or just starting out.",
+      "whosThere": "Women commercial real estate investors, syndication sponsors and passive investors",
+      "cost": "Not listed (typically free; RSVP on Meetup)",
+      "link": "https://www.meetup.com/austin-real-estate-superladies-meetup-group/events/317804436/",
+      "linkLabel": "Meetup event"
+    },
+    {
       "title": "AAA CAM Credential Course (Hybrid)",
       "start": "2027-03-01T00:00:00-06:00",
       "end": "2027-03-01T23:59:00-06:00",
@@ -4141,15 +3791,15 @@
         "INVESTORS",
         "DEVELOPERS"
       ],
-      "verified": false,
+      "verified": true,
       "priority": false,
-      "host": "Austin Commercial Real Estate Investing Discussion Group",
-      "location": "Casa Chapala Mexican Restaurant, 9041 Research Blvd at Burnet Rd, Austin, TX 78758",
-      "description": "Weekly Tuesday lunch discussion for commercial real estate investors. This March 2 date is inferred from the weekly pattern; the Meetup ical feed only lists dates through February 9, so verify before attending.",
-      "whosThere": "Austin commercial investors, developers, brokers and lenders",
-      "cost": "Buy your own lunch",
-      "link": "https://www.meetup.com/austincommercialrealestateinvesting-com/events/",
-      "linkLabel": "Meetup group events"
+      "host": "Austin Commercial Real Estate Investing Discussion Group (Ken Harris; leadership passing to Linda Pedersen of REIFTW)",
+      "location": "Casa Chapala, 9041 Research Blvd Ste 100, Austin, TX 78759",
+      "description": "Weekly Tuesday lunch bringing together commercial real estate investors of all experience levels, with a focus on apartment investing, for networking and education. Attendees introduce themselves, ask questions and sometimes hear from guest speakers.",
+      "whosThere": "Commercial and multifamily investors, syndicators, lenders and brokers",
+      "cost": "Buy a buffet lunch or pay a $10 service fee (includes iced tea and water)",
+      "link": "https://www.meetup.com/austincommercialrealestateinvesting-com/events/fdjrktykcfbdb/",
+      "linkLabel": "Meetup event"
     },
     {
       "title": "Austin Zoning and Platting Commission - Regular Meeting",
@@ -4171,6 +3821,26 @@
       "linkLabel": "ZAP agendas"
     },
     {
+      "title": "Bee Cave Planning and Zoning Commission - Regular Meeting",
+      "start": "2027-03-02T18:00:00-06:00",
+      "end": "2027-03-02T20:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING",
+        "BUILDERS"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "City of Bee Cave",
+      "location": "Bee Cave City Hall, Council Chambers, 4000 Galleria Pkwy., Bee Cave, TX 78738",
+      "description": "Regular meeting of the Bee Cave Planning and Zoning Commission; the city page says 1st and 3rd Tuesdays at 6 pm, though another city page says Tuesdays as needed, so some dates may not be held. Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
+      "cost": "Free",
+      "link": "https://beecavetexas.gov/government/boards_commissions/planning_zoning_commission.php",
+      "linkLabel": "Bee Cave P&Z"
+    },
+    {
       "title": "Georgetown Planning and Zoning Commission - Regular Meeting",
       "start": "2027-03-02T18:00:00-06:00",
       "end": "2027-03-02T21:00:00-06:00",
@@ -4189,6 +3859,26 @@
       "cost": "Free",
       "link": "https://georgetown.org/agendas",
       "linkLabel": "Georgetown agendas"
+    },
+    {
+      "title": "Cedar Park Planning and Zoning Commission - Regular Meeting",
+      "start": "2027-03-02T18:30:00-06:00",
+      "end": "2027-03-02T20:30:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING",
+        "BUILDERS"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "City of Cedar Park",
+      "location": "Cedar Park City Hall, Council Chambers, 450 Cypress Creek Rd., Building 1, Cedar Park, TX 78613",
+      "description": "Regular meeting of the Cedar Park Planning and Zoning Commission (1st and 3rd Tuesdays). Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
+      "cost": "Free",
+      "link": "https://www.cedarparktexas.gov/government/boards-commissions/planning-zoning-commission",
+      "linkLabel": "Cedar Park P&Z"
     },
     {
       "title": "Hutto Planning and Zoning Commission - Regular Meeting",
@@ -4246,6 +3936,314 @@
       "cost": "See link",
       "link": "https://www.austinaptassoc.com/events/?Page=2",
       "linkLabel": "AAA events calendar"
+    },
+    {
+      "title": "Hays County Commercial Real Estate Opportunities Group: Monthly Meetup",
+      "start": "2027-03-09T08:30:00-06:00",
+      "end": "2027-03-09T09:30:00-06:00",
+      "allDay": false,
+      "categories": [
+        "INVESTORS",
+        "DEVELOPERS"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "Hays County Commercial Real Estate Opportunities Group",
+      "location": "Buda, TX (recent meetings at Buda Welcome Center, 303 Main St, and Buda Fire Station #1, 209 FM 2770; venue announced per meeting)",
+      "description": "Second Tuesday morning meetup on commercial real estate and development opportunities across Hays County, with networking before and after. Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "Hays County commercial brokers, developers, bankers, EDC staff and investors",
+      "cost": "Free",
+      "link": "https://www.meetup.com/hays-county-commercial-real-estate-meetup-group/",
+      "linkLabel": "Meetup group"
+    },
+    {
+      "title": "Austin City Council Work Session",
+      "start": "2027-03-09T09:00:00-06:00",
+      "end": "2027-03-09T13:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "City of Austin",
+      "location": "Austin City Hall, Boards and Commissions Room 1101, 301 W. Second St., Austin, TX 78701",
+      "description": "Council work session held the Tuesday before the regular Thursday meeting; briefings and discussion on upcoming agenda items including zoning and land development code topics. Date verified on the adopted 2027 Council Meeting Schedule; the 9 am start is the usual time, confirm on the posted agenda.",
+      "whosThere": "Council members, city staff, developers, land use attorneys, advocates, residents",
+      "cost": "Free",
+      "link": "https://services.austintexas.gov/edims/document.cfm?id=483052",
+      "linkLabel": "2027 Council meeting schedule"
+    },
+    {
+      "title": "Hays County Commissioners Court - Regular Session",
+      "start": "2027-03-09T09:00:00-06:00",
+      "end": "2027-03-09T12:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "Hays County Commissioners Court",
+      "location": "Hays County Historic Courthouse, 111 E. San Antonio St., San Marcos, TX 78666",
+      "description": "Regular session of the Hays County Commissioners Court (Tuesdays 9 am); subdivision plats and development items appear regularly. Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "County commissioners, county judge, planning and development staff, developers, engineers, residents",
+      "cost": "Free",
+      "link": "https://www.hayscountytx.gov/commissioners-court-meeting-dates",
+      "linkLabel": "Hays County meeting dates"
+    },
+    {
+      "title": "Travis County Commissioners Court - Voting Session",
+      "start": "2027-03-09T09:00:00-06:00",
+      "end": "2027-03-09T13:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "Travis County Commissioners Court",
+      "location": "Commissioners Courtroom, 700 Lavaca St., 1st Floor, Austin, TX 78701",
+      "description": "Weekly voting session of the Travis County Commissioners Court (Tuesdays 9 am); subdivision, development and road items appear regularly. A 2027 court calendar had not been posted as of Dec 14, 2026. Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "County commissioners, county judge, planning and development staff, developers, engineers, residents",
+      "cost": "Free",
+      "link": "https://www.traviscountytx.gov/commissioners-court",
+      "linkLabel": "Travis County Commissioners Court"
+    },
+    {
+      "title": "Williamson County Commissioners Court - Regular Session",
+      "start": "2027-03-09T09:30:00-06:00",
+      "end": "2027-03-09T12:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "Williamson County",
+      "location": "Williamson County Courthouse, Commissioners Courtroom, 710 S. Main St., Georgetown, TX 78626",
+      "description": "Regular session of the Williamson County Commissioners Court (Tuesdays 9:30 am). No 2027 agendas were posted on the Destiny portal as of Dec 14, 2026. Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "County commissioners, county judge, planning and development staff, developers, engineers, residents",
+      "cost": "Free",
+      "link": "https://public.destinyhosted.com/94526/agenda/agenda.cfm",
+      "linkLabel": "Williamson County agendas"
+    },
+    {
+      "title": "Behind the Deal: LIVE Commercial Real Estate Development Case Studies",
+      "start": "2027-03-09T11:30:00-06:00",
+      "end": "2027-03-09T13:30:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "INVESTORS",
+        "BUILDERS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Real Estate Investing For The Win (Linda Pedersen) with Austin Commercial Real Estate Investing Discussion",
+      "location": "Casa Chapala, 9041 Research Blvd #100, Austin, TX 78759",
+      "description": "Monthly second Tuesday session following two active Central Texas commercial developments, a 40 acre RV resort near Bastrop and a mixed use retail project in Buda, through each stage from site selection to operations. Includes live case studies, Q and A and occasional construction site tours.",
+      "whosThere": "Developers, commercial investors, builders, lenders and brokers",
+      "cost": "Free; purchase lunch to support the venue",
+      "link": "https://www.meetup.com/reiftw/events/fzdqbvykcfbmb/",
+      "linkLabel": "Meetup event"
+    },
+    {
+      "title": "Austin Commercial Real Estate Investing Discussion (weekly lunch)",
+      "start": "2027-03-09T11:45:00-06:00",
+      "end": "2027-03-09T13:15:00-06:00",
+      "allDay": false,
+      "categories": [
+        "INVESTORS",
+        "DEVELOPERS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Commercial Real Estate Investing Discussion Group (Ken Harris; leadership passing to Linda Pedersen of REIFTW)",
+      "location": "Casa Chapala, 9041 Research Blvd Ste 100, Austin, TX 78759",
+      "description": "Weekly Tuesday lunch for commercial property investors at any experience level with a focus on apartment deals. The REIFTW Behind the Deal case study session is scheduled at the same venue on this date, so expect a combined crowd.",
+      "whosThere": "Commercial and multifamily investors, syndicators, lenders and brokers",
+      "cost": "Buy a buffet lunch or pay a $10 service fee (includes iced tea and water)",
+      "link": "https://www.meetup.com/austincommercialrealestateinvesting-com/events/fdjrktykcfbmb/",
+      "linkLabel": "Meetup event"
+    },
+    {
+      "title": "Austin Planning Commission - Regular Meeting",
+      "start": "2027-03-09T18:00:00-06:00",
+      "end": "2027-03-09T22:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING"
+      ],
+      "verified": true,
+      "priority": true,
+      "host": "City of Austin Planning Commission",
+      "location": "Austin City Hall, Council Chambers Room 1001, 301 W. Second St., Austin, TX 78701",
+      "description": "Regular meeting of the Austin Planning Commission (2nd and 4th Tuesdays at 6 pm). Date appears on the Planning Commission 2027 meeting schedule (posted as a draft with the Oct 13, 2026 agenda); confirm the posted agenda before attending.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
+      "cost": "Free",
+      "link": "https://services.austintexas.gov/edims/document.cfm?id=482993",
+      "linkLabel": "Planning Commission 2027 schedule"
+    },
+    {
+      "title": "Buda Planning and Zoning Commission - Regular Meeting",
+      "start": "2027-03-09T18:00:00-06:00",
+      "end": "2027-03-09T20:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING",
+        "BUILDERS"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "City of Buda Planning and Zoning Commission",
+      "location": "Buda City Hall, 405 E. Loop St., Buda, TX 78610",
+      "description": "Regular meeting of the Buda Planning and Zoning Commission (2nd and 4th Tuesdays at 6 pm). Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
+      "cost": "Free",
+      "link": "https://www.budatx.gov/Calendar.aspx",
+      "linkLabel": "Buda calendar"
+    },
+    {
+      "title": "Georgetown City Council - Regular Meeting",
+      "start": "2027-03-09T18:00:00-06:00",
+      "end": "2027-03-09T21:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING",
+        "BUILDERS"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "City of Georgetown",
+      "location": "Georgetown Council and Courts Building, 510 W. 9th St., Georgetown, TX 78626",
+      "description": "Regular Georgetown City Council meeting (2nd and 4th Tuesdays at 6 pm); zoning cases recommended by P&Z are heard here. Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
+      "cost": "Free",
+      "link": "https://georgetown.org/agendas",
+      "linkLabel": "Georgetown agendas"
+    },
+    {
+      "title": "San Marcos Planning and Zoning Commission - Regular Meeting",
+      "start": "2027-03-09T18:00:00-06:00",
+      "end": "2027-03-09T20:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "City of San Marcos Planning and Zoning Commission",
+      "location": "San Marcos City Hall, Council Chambers, 630 E. Hopkins St., San Marcos, TX 78666",
+      "description": "Regular meeting of the San Marcos Planning and Zoning Commission (2nd and 4th Tuesdays at 6 pm). Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
+      "cost": "Free",
+      "link": "https://www.sanmarcostx.gov/585/Planning-Zoning-Commission",
+      "linkLabel": "San Marcos P&Z"
+    },
+    {
+      "title": "Kyle Planning and Zoning Commission - Regular Meeting",
+      "start": "2027-03-09T18:30:00-06:00",
+      "end": "2027-03-09T20:30:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING",
+        "BUILDERS"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "City of Kyle",
+      "location": "Kyle City Hall, Council Chambers, 100 W. Center St., Kyle, TX 78640",
+      "description": "Regular meeting of the Kyle Planning and Zoning Commission (2nd and 4th Tuesdays at 6:30 pm). Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
+      "cost": "Free",
+      "link": "https://cityofkyletx.granicus.com/ViewPublisher.php?view_id=3",
+      "linkLabel": "Kyle agendas"
+    },
+    {
+      "title": "ACRES March 2027 Luncheon",
+      "start": "2027-03-10T11:30:00-06:00",
+      "end": "2027-03-10T13:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "INVESTORS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Commercial Real Estate Society (ACRES)",
+      "location": "County Line on the Hill, 6500 West Bee Cave Rd, Austin, TX",
+      "description": "Monthly ACRES luncheon for Austin commercial brokers, developers and lenders; program not yet listed. Guests must be sponsored by a current member; registration closes Mar 8 at noon.",
+      "whosThere": "Commercial brokers, developers, lenders, title and legal professionals (members and member guests)",
+      "cost": "Guest $50 (guest of current ACRES member only); member price not listed",
+      "link": "https://austin-acres.com/event-6936838",
+      "linkLabel": "ACRES event page"
+    },
+    {
+      "title": "Austin City Council Regular Meeting (zoning cases)",
+      "start": "2027-03-11T10:00:00-06:00",
+      "end": "2027-03-11T18:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "City of Austin",
+      "location": "Austin City Hall, Council Chambers Room 1001, 301 W. Second St., Austin, TX 78701",
+      "description": "Regular Austin City Council meeting; zoning and neighborhood plan amendment cases are typically taken up in the afternoon. Date verified on the adopted 2027 Council Meeting Schedule.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
+      "cost": "Free",
+      "link": "https://services.austintexas.gov/edims/document.cfm?id=483052",
+      "linkLabel": "2027 Council meeting schedule"
+    },
+    {
+      "title": "Leander Planning and Zoning Commission - Regular Meeting",
+      "start": "2027-03-11T18:00:00-06:00",
+      "end": "2027-03-11T20:00:00-06:00",
+      "allDay": false,
+      "categories": [
+        "DEVELOPERS",
+        "PLANNING",
+        "BUILDERS"
+      ],
+      "verified": false,
+      "priority": false,
+      "host": "City of Leander Planning and Zoning Commission",
+      "location": "Pat Bryson Municipal Hall, 201 N. Brushy St., Leander, TX 78641",
+      "description": "Regular meeting of the Leander Planning and Zoning Commission (2nd and 4th Thursdays at 6 pm). Inferred from regular schedule; confirm agenda before attending.",
+      "whosThere": "Commissioners, planning staff, developers, land use attorneys, engineers, residents",
+      "cost": "Free",
+      "link": "https://www.leandertx.gov/564/Planning-Zoning-Commission",
+      "linkLabel": "Leander P&Z"
+    },
+    {
+      "title": "Austin Investor Social Hour",
+      "start": "2027-03-11T18:30:00-06:00",
+      "end": "2027-03-11T20:30:00-06:00",
+      "allDay": false,
+      "categories": [
+        "INVESTORS"
+      ],
+      "verified": true,
+      "priority": false,
+      "host": "Austin Real Estate Investors (Jordan Moorhead, The Moorhead Team)",
+      "location": "Draught House Pub and Brewery, 4112 Medical Pkwy, Austin, TX 78756",
+      "description": "Casual second Thursday monthly meetup for real estate investors in a dedicated event space, open to house hackers, BRRRR, buy and hold, flipping and commercial investors. No sales pitches.",
+      "whosThere": "Residential and small commercial investors, agents and lenders; typically 30 to 60 attendees",
+      "cost": "Free; buy your own drinks",
+      "link": "https://www.meetup.com/meetup-group-yvkzijtj/events/316598587/",
+      "linkLabel": "Meetup event"
     }
   ]
 }
